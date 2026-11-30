@@ -1,0 +1,12 @@
+{
+  "motivo": "Caracteres de control ya presentes en fuentes recuperadas: backspace+oxed a boxed, formfeed+rac a frac. En C01 043-049 se restauran flechas to y text deteriorados por tabulaciones. Originales intactos en ZIP de respaldo.",
+  "archivos": [
+    "algebra-proschle/soluciones/C02_EJ_041_049_v03.tex",
+    "algebra-proschle/soluciones/C01_EJ_043_049.tex",
+    "algebra-proschle/archivo-tex/resuelta/02_Ejercicios/C02_Soluciones_041_049.tex",
+    "algebra-proschle/archivo-tex/critica/02_Aparato/Soluciones/C02_EJ_041_049.tex",
+    "algebra-proschle/archivo-tex/critica/02_Aparato/Soluciones/C02_EJ_041_049_v02.tex",
+    "algebra-proschle/archivo-tex/critica/02_Aparato/Soluciones/C02_EJ_041_049_v03.tex",
+    "algebra-proschle/archivo-tex/critica/02_Aparato/Soluciones/C01_EJ_043_049.tex"
+  ]
+}

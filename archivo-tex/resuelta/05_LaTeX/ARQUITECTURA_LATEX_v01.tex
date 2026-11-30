@@ -1,0 +1,83 @@
+% Documento importado: resuelta/05_LaTeX/ARQUITECTURA_LATEX_v01.md
+% Fuente: https://docs.google.com/document/d/16SLJ0ohJA7joakWDicBhk8vqcLd2xNVS/edit?usp=drivesdk&ouid=112048658071900252983&rtpof=true&sd=true
+\section*{Arquitectura LaTeX v0.1 --- Pröschle}
+
+\subsection*{Estado}
+
+Este archivo define la arquitectura de producción futura. De acuerdo con el protocolo editorial vigente, \textbf{no sustituye el Markdown canónico ni autoriza compilación incremental por capítulo}.
+
+\subsection*{Clase}
+
+\texttt{amsbook}
+
+\subsection*{Principio}
+
+LaTeX se generará desde la fuente Markdown cerrada sólo después de completar transcripción, cotejo, normalización, ejercicios y soluciones.
+
+\subsection*{Estructura prevista}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{latex/}
+\NormalTok{├── main.tex}
+\NormalTok{├── preamble.tex}
+\NormalTok{├── metadata.tex}
+\NormalTok{├── frontmatter/}
+\NormalTok{│   ├── portada.tex}
+\NormalTok{│   ├── prefacios.tex}
+\NormalTok{│   └── nuevos{-}programas.tex}
+\NormalTok{├── parte{-}01/}
+\NormalTok{│   ├── c01{-}introduccion.tex}
+\NormalTok{│   ├── c02{-}adicion{-}sustraccion.tex}
+\NormalTok{│   ├── c03{-}multiplicacion.tex}
+\NormalTok{│   ├── c04{-}division.tex}
+\NormalTok{│   ├── c05{-}desigualdades.tex}
+\NormalTok{│   ├── c06{-}sistemas{-}primer{-}grado.tex}
+\NormalTok{│   ├── c07{-}proporciones.tex}
+\NormalTok{│   └── c08{-}representacion{-}grafica.tex}
+\NormalTok{├── parte{-}02/}
+\NormalTok{│   ├── c09{-}variacion{-}proporcional.tex}
+\NormalTok{│   ├── c10{-}potencias.tex}
+\NormalTok{│   ├── c11{-}raices.tex}
+\NormalTok{│   ├── c12{-}ecuaciones{-}segundo{-}grado.tex}
+\NormalTok{│   └── c13{-}sistemas{-}segundo{-}grado.tex}
+\NormalTok{├── parte{-}03/}
+\NormalTok{│   ├── c14{-}sistemas{-}primer{-}grado.tex}
+\NormalTok{│   ├── c15{-}sistemas{-}segundo{-}grado.tex}
+\NormalTok{│   ├── c16{-}representacion{-}grafica.tex}
+\NormalTok{│   ├── c17{-}logaritmos.tex}
+\NormalTok{│   ├── c18{-}progresion{-}aritmetica.tex}
+\NormalTok{│   ├── c19{-}progresion{-}geometrica.tex}
+\NormalTok{│   ├── c20{-}interes{-}compuesto.tex}
+\NormalTok{│   └── c21{-}anualidades.tex}
+\NormalTok{├── respuestas/}
+\NormalTok{├── figuras/}
+\NormalTok{├── aparato{-}editorial/}
+\NormalTok{└── indices/}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection*{Capas tipográficas}
+
+La producción debe distinguir visual y semánticamente:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  texto original de Pröschle;
+\item
+  notas/intervenciones editoriales;
+\item
+  soluciones nuevas;
+\item
+  comentarios pedagógicos.
+\end{enumerate}
+
+\subsection*{Trazabilidad}
+
+Toda unidad LaTeX deberá poder remontarse a:
+
+\nolinkurl{archivo\ .tex\ →\ nota\ Markdown\ canónica\ →\ página(s)\ PRO-ALG97\ →\ scan_id\ del\ máster}
+
+La trazabilidad se conserva en el ledger de digitalización.

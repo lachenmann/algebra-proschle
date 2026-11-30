@@ -1,0 +1,537 @@
+\section*{Capítulo II --- Ejercicios 41--49 (p.~43)}
+
+\subsection*{Idea para el principiante}
+
+Cuando hay paréntesis dentro de otros paréntesis, el procedimiento más seguro es trabajar \textbf{desde el interior hacia el exterior}.
+
+En cada paso hay que mirar el signo que precede al paréntesis:
+
+\begin{itemize}
+\tightlist
+\item
+  si es \texttt{+}, los signos interiores se conservan;
+\item
+  si es \texttt{−}, todos los signos interiores cambian al eliminar el paréntesis.
+\end{itemize}
+
+Sólo después de quitar correctamente los paréntesis se reducen los términos semejantes.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-041 --- impreso 41}
+
+\[
+(7a-2b)-[(3a-c)-(2b-3c)].
+\]
+
+\subsubsection*{Paso 1. Resolvemos el paréntesis más interior}
+
+\[
+(3a-c)-(2b-3c)=3a-c-2b+3c.
+\]
+
+Reducimos los términos en \(c\):
+
+\[
+-c+3c=2c,
+\]
+
+por lo que el corchete vale
+
+\[
+3a-2b+2c.
+\]
+
+\subsubsection*{Paso 2. Restamos todo el corchete}
+
+\[
+(7a-2b)-(3a-2b+2c).
+\]
+
+Cambiamos los signos del corchete:
+
+\[
+7a-2b-3a+2b-2c.
+\]
+
+\subsubsection*{Paso 3. Reducimos}
+
+\[
+(7-3)a+(-2+2)b-2c.
+\]
+
+Entonces
+
+\[
+\boxed{4a-2c}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-042 --- impreso 42}
+
+\[
+2-x-[7x-\{9x-(3+6x)\}].
+\]
+
+\subsubsection*{Paso 1. Paréntesis interior}
+
+\[
+9x-(3+6x)=9x-3-6x=3x-3.
+\]
+
+\subsubsection*{Paso 2. Llaves}
+
+\[
+7x-(3x-3)=7x-3x+3=4x+3.
+\]
+
+\subsubsection*{Paso 3. Corchete exterior}
+
+\[
+2-x-(4x+3)=2-x-4x-3.
+\]
+
+Reducimos:
+
+\[
+\boxed{-5x-1}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-043 --- impreso 43}
+
+\[
+2x-[(17-9x)+(x+1)].
+\]
+
+Dentro del corchete:
+
+\[
+17-9x+x+1=18-8x.
+\]
+
+Entonces:
+
+\[
+2x-(18-8x)=2x-18+8x.
+\]
+
+Por tanto:
+
+\[
+\boxed{10x-18}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-044 --- impreso 44}
+
+\[
+(2a-b)-[5b-(a+2b)+(a-4b)].
+\]
+
+\subsubsection*{Paso 1. Resolvemos el corchete}
+
+\[
+5b-(a+2b)+(a-4b)
+=5b-a-2b+a-4b.
+\]
+
+Los términos en \(a\) se anulan:
+
+\[
+-a+a=0,
+\]
+
+y para \(b\):
+
+\[
+5b-2b-4b=-b.
+\]
+
+Así, el corchete vale \(-b\).
+
+\subsubsection*{Paso 2. Sustituimos}
+
+\[
+(2a-b)-(-b)=2a-b+b.
+\]
+
+Resultado:
+
+\[
+\boxed{2a}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-045 --- impreso 45}
+
+\[
+(x-2y)-[\{3x-(2y-z)\}-\{4x-(3y-2z)\}].
+\]
+
+\subsubsection*{Paso 1. Primera llave}
+
+\[
+3x-(2y-z)=3x-2y+z.
+\]
+
+\subsubsection*{Paso 2. Segunda llave}
+
+\[
+4x-(3y-2z)=4x-3y+2z.
+\]
+
+\subsubsection*{Paso 3. Restamos ambas expresiones dentro del corchete}
+
+\[
+(3x-2y+z)-(4x-3y+2z).
+\]
+
+Cambiamos los signos de la segunda:
+
+\[
+3x-2y+z-4x+3y-2z=-x+y-z.
+\]
+
+\subsubsection*{Paso 4. Restamos el corchete exterior}
+
+\[
+(x-2y)-(-x+y-z).
+\]
+
+\[
+x-2y+x-y+z.
+\]
+
+Resultado:
+
+\[
+\boxed{2x-3y+z}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-046 --- impreso 46}
+
+\[
+44x+\{48y-(6z+3y-7x)+4z\}-\{48x-8y+2z-(4x+y)\}.
+\]
+
+\subsubsection*{Paso 1. Primera llave}
+
+\[
+48y-(6z+3y-7x)+4z
+=48y-6z-3y+7x+4z.
+\]
+
+Reducimos:
+
+\[
+=7x+45y-2z.
+\]
+
+\subsubsection*{Paso 2. Segunda llave}
+
+\[
+48x-8y+2z-(4x+y)
+=48x-8y+2z-4x-y.
+\]
+
+\[
+=44x-9y+2z.
+\]
+
+\subsubsection*{Paso 3. Sustituimos en la expresión original}
+
+\[
+44x+(7x+45y-2z)-(44x-9y+2z).
+\]
+
+Quitamos el último paréntesis cambiando signos:
+
+\[
+44x+7x+45y-2z-44x+9y-2z.
+\]
+
+Reducimos:
+
+\[
+\boxed{7x+54y-4z}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-047 --- impreso 47}
+
+\[
+(5x-3y-7z)-[(8x-9y-3z)-\{(9y-3x-7z)-(8y-7x-2z)\}].
+\]
+
+\subsubsection*{Paso 1. Llave interior}
+
+\[
+(9y-3x-7z)-(8y-7x-2z)
+\]
+
+\[
+=9y-3x-7z-8y+7x+2z.
+\]
+
+Reducimos:
+
+\[
+=4x+y-5z.
+\]
+
+\subsubsection*{Paso 2. Corchete}
+
+\[
+(8x-9y-3z)-(4x+y-5z).
+\]
+
+\[
+=8x-9y-3z-4x-y+5z
+=4x-10y+2z.
+\]
+
+\subsubsection*{Paso 3. Expresión exterior}
+
+\[
+(5x-3y-7z)-(4x-10y+2z).
+\]
+
+\[
+=5x-3y-7z-4x+10y-2z.
+\]
+
+Resultado:
+
+\[
+\boxed{x+7y-9z}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-048 --- impreso 48}
+
+\[
+7\frac58a+\left\{\left(2\frac14x-\frac18b\right)-\left(7\frac13a+3x\right)\right\}+(1,5b-0,25x).
+\]
+
+\subsubsection*{Paso 1. Convertimos números mixtos y decimales útiles}
+
+\[
+7\frac58=\frac{61}{8},
+\qquad
+2\frac14=\frac94,
+\qquad
+7\frac13=\frac{22}{3},
+\]
+
+\[
+1,5=\frac32,
+\qquad
+0,25=\frac14.
+\]
+
+\subsubsection*{Paso 2. Quitamos los paréntesis interiores}
+
+\[
+\frac{61}{8}a+
+\left(\frac94x-\frac18b-\frac{22}{3}a-3x\right)
++\frac32b-\frac14x.
+\]
+
+\subsubsection*{Paso 3. Agrupamos por letra}
+
+Para \(a\):
+
+\[
+\frac{61}{8}-\frac{22}{3}
+=\frac{183-176}{24}
+=\frac7{24}.
+\]
+
+Para \(x\):
+
+\[
+\frac94-3-\frac14
+=\frac94-\frac{12}{4}-\frac14
+=-1.
+\]
+
+Para \(b\):
+
+\[
+-\frac18+\frac32
+=-\frac18+\frac{12}{8}
+=\frac{11}{8}.
+\]
+
+Resultado:
+
+\[
+\boxed{\frac7{24}a-x+\frac{11}{8}b}.
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{PRO-ALG97-C02-EJ-049 --- impreso 49}
+
+\[
+\left(2\frac12x-3\frac14y\right)
+-\left\{\left(1\frac56x-2y\right)-\left(1\frac34y-2\frac12z\right)\right\}
+-\left(\frac23x-2,5z\right).
+\]
+
+\subsubsection*{Paso 1. Convertimos a fracciones impropias}
+
+\[
+2\frac12=\frac52,
+\quad
+3\frac14=\frac{13}{4},
+\quad
+1\frac56=\frac{11}{6},
+\]
+
+\[
+1\frac34=\frac74,
+\quad
+2\frac12=\frac52,
+\quad
+2,5=\frac52.
+\]
+
+\subsubsection*{Paso 2. Resolvemos la llave}
+
+\[
+\left(\frac{11}{6}x-2y\right)-\left(\frac74y-\frac52z\right)
+\]
+
+\[
+=\frac{11}{6}x-2y-\frac74y+\frac52z.
+\]
+
+Como
+
+\[
+-2y-\frac74y=-\frac{15}{4}y,
+\]
+
+la llave vale
+
+\[
+\frac{11}{6}x-\frac{15}{4}y+\frac52z.
+\]
+
+\subsubsection*{Paso 3. Sustituimos}
+
+\[
+\frac52x-\frac{13}{4}y
+-
+\left(\frac{11}{6}x-\frac{15}{4}y+\frac52z\right)
+-
+\left(\frac23x-\frac52z\right).
+\]
+
+Quitamos los paréntesis:
+
+\[
+\frac52x-\frac{13}{4}y
+-\frac{11}{6}x+\frac{15}{4}y-\frac52z
+-\frac23x+\frac52z.
+\]
+
+\subsubsection*{Paso 4. Reducimos}
+
+Para \(x\):
+
+\[
+\frac52-\frac{11}{6}-\frac23
+=
+\frac{15}{6}-\frac{11}{6}-\frac{4}{6}
+=
+0.
+\]
+
+Para \(y\):
+
+\[
+-\frac{13}{4}+\frac{15}{4}
+=
+\frac{2}{4}
+=
+\frac12.
+\]
+
+Los términos en \(z\) se anulan:
+
+\[
+-\frac52z+\frac52z=0.
+\]
+
+Por tanto,
+
+\[
+\boxed{\frac12y}.
+\]
+
+\subsubsection*{Comprobación estructural}
+
+Las lecturas fijadas por la ampliación hacen que los términos en \(x\) se cancelen exactamente:
+
+\[
+\frac52-\frac{11}{6}-\frac23=0,
+\]
+
+y también los términos en \(z\):
+
+\[
+-\frac52+\frac52=0.
+\]
+
+Sólo queda \(\frac12y\).
+
+\subsubsection*{Nota de cotejo}
+
+La ampliación adicional del ejemplar físico fija:
+
+\[
+2\frac12x,\qquad 1\frac56x,\qquad \frac23x,
+\]
+
+corrigiendo las lecturas anteriores \(2\frac14x\), \(1\frac58x\) y \(\frac38x\).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection*{Verificación del bloque}
+
+\begin{itemize}
+\tightlist
+\item
+  Los nueve resultados fueron recalculados independientemente por reducción simbólica.
+\item
+  Los ejercicios 48--49 fueron cotejados contra las capturas de la página y una ampliación adicional del ejemplar físico.
+\item
+  En el ejercicio 49 se fija definitivamente en trabajo la lectura \(2\frac12x\), \(1\frac56x\) y \(\frac23x-2,5z\).
+\end{itemize}
+
+\subsection*{Estado}
+
+\begin{itemize}
+\tightlist
+\item
+  Hecho: 9/9 enunciados cotejados en trabajo.
+\item
+  Hecho: 9/9 soluciones desarrolladas con criterio \texttt{NOVICE\_FIRST}.
+\item
+  Hecho: verificación algebraica de trabajo.
+\item
+  Hecho: segundo cotejo visual de la página.
+\item
+  Pendiente: cierre editorial definitivo contra máster de preservación.
+\end{itemize}

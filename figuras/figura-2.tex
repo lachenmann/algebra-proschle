@@ -1,0 +1,17 @@
+\begin{center}
+\begin{tikzpicture}[x=0.82cm,y=0.8cm,>=stealth]
+  \draw[<->,line width=0.55pt] (-4.7,0)--(4.7,0);
+  \foreach \x in {-4,-3,-2,-1,0,1,2,3,4}{
+    \draw (\x,0.09)--(\x,-0.09);
+    \node[above=4pt,font=\scriptsize] at (\x,0) {\ifnum\x>0 +\fi\x};
+  }
+  \node[below=3pt,font=\scriptsize] at (-4,0) {$C'$};
+  \node[below=3pt,font=\scriptsize] at (-3,0) {$B'$};
+  \node[below=3pt,font=\scriptsize] at (0,0) {$A$};
+  \node[below=3pt,font=\scriptsize] at (3,0) {$B$};
+  \node[below=3pt,font=\scriptsize] at (4,0) {$C$};
+  \node[below=14pt,font=\scriptsize\scshape] at (-2,0) {números negativos};
+  \node[below=14pt,font=\scriptsize\scshape] at (2,0) {números positivos};
+\end{tikzpicture}
+\par\smallskip{\small Figura 2. Reconstrucción vectorial de la muestra previa.}\par
+\end{center}

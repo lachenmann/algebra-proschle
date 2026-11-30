@@ -1,0 +1,206 @@
+% Documento importado: resuelta/02_Ejercicios/C02_Soluciones_050_057.md
+% Fuente: https://docs.google.com/document/d/1fFpspgsXc2Qs4fhZTXLmEnm5Z8sJVHTS/edit?usp=drivesdk&ouid=112048658071900252983&rtpof=true&sd=true
+\section*{\texorpdfstring{C02 --- Soluciones \nolinkurl{PRO-ALG-C02-EJ-050}--\texttt{057}}{C02 --- Soluciones PRO-ALG-C02-EJ-050--057}}
+
+\textbf{Bloque:} encerrar todos los términos menos el primero en un único sustraendo\\
+\textbf{Página impresa:} 44\\
+\textbf{Estado:} CERRADO PROVISIONAL\\
+\textbf{Método:} invertir dentro del sustraendo el signo de cada término posterior al primero y verificar reabriendo el paréntesis.
+
+\subsection*{Regla operativa del bloque}
+
+Si una expresión tiene la forma
+
+\[
+A+t_2+t_3+\cdots+t_n,
+\]
+
+y se quiere dejar \(A\) como minuendo y encerrar todos los términos restantes en un solo sustraendo, se escribe
+
+\[
+A-(-t_2-t_3-\cdots-t_n).
+\]
+
+Es decir: \textbf{cada término que entra al sustraendo cambia de signo}. Al volver a suprimir el paréntesis precedido por signo menos, se recupera exactamente la expresión original.
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-050} --- impreso 50}{PRO-ALG-C02-EJ-050 --- impreso 50}}
+
+\[
+a-b-c.
+\]
+
+Los términos posteriores a \(a\) son \(-b\) y \(-c\); dentro del sustraendo deben aparecer con signos contrarios:
+
+\[
+\boxed{a-(b+c)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+a-(b+c)=a-b-c.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-051} --- impreso 51}{PRO-ALG-C02-EJ-051 --- impreso 51}}
+
+\[
+a-b+c.
+\]
+
+Al invertir los signos de los términos posteriores al primero:
+
+\[
+-b\mapsto +b,
+\qquad
++c\mapsto -c.
+\]
+
+Por tanto:
+
+\[
+\boxed{a-(b-c)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+a-(b-c)=a-b+c.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-052} --- impreso 52}{PRO-ALG-C02-EJ-052 --- impreso 52}}
+
+\[
+a-x+y-z.
+\]
+
+Invertimos los signos de \(-x\), \(+y\) y \(-z\) dentro del sustraendo:
+
+\[
+\boxed{a-(x-y+z)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+a-(x-y+z)=a-x+y-z.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-053} --- impreso 53}{PRO-ALG-C02-EJ-053 --- impreso 53}}
+
+\[
+a-x-y+z.
+\]
+
+Dentro del sustraendo deben aparecer \(+x\), \(+y\) y \(-z\):
+
+\[
+\boxed{a-(x+y-z)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+a-(x+y-z)=a-x-y+z.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-054} --- impreso 54}{PRO-ALG-C02-EJ-054 --- impreso 54}}
+
+\[
+x+y-3-z.
+\]
+
+Los términos posteriores a \(x\) son \(+y\), \(-3\) y \(-z\). Al invertir sus signos:
+
+\[
+\boxed{x-(-y+3+z)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+x-(-y+3+z)=x+y-3-z.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-055} --- impreso 55}{PRO-ALG-C02-EJ-055 --- impreso 55}}
+
+\[
+x+2-y+z.
+\]
+
+Dentro del sustraendo escribimos los signos contrarios de \(+2\), \(-y\) y \(+z\):
+
+\[
+\boxed{x-(-2+y-z)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+x-(-2+y-z)=x+2-y+z.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-056} --- impreso 56}{PRO-ALG-C02-EJ-056 --- impreso 56}}
+
+\[
+m+p+5-n.
+\]
+
+Invertimos los signos de \(+p\), \(+5\) y \(-n\):
+
+\[
+\boxed{m-(-p-5+n)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+m-(-p-5+n)=m+p+5-n.
+\]
+
+\subsection*{\texorpdfstring{\nolinkurl{PRO-ALG-C02-EJ-057} --- impreso 57}{PRO-ALG-C02-EJ-057 --- impreso 57}}
+
+\[
+a+4+b-c.
+\]
+
+Al pasar \(+4\), \(+b\) y \(-c\) al sustraendo, sus signos se invierten:
+
+\[
+\boxed{a-(-4-b+c)}.
+\]
+
+\textbf{Verificación:}
+
+\[
+a-(-4-b+c)=a+4+b-c.
+\]
+
+\subsection*{Verificación independiente del bloque}
+
+Se realizó un segundo control estructural reabriendo cada sustraendo:
+
+\begin{itemize}
+\tightlist
+\item
+  EJ-050: \(a-(b+c)=a-b-c\).
+\item
+  EJ-051: \(a-(b-c)=a-b+c\).
+\item
+  EJ-052: \(a-(x-y+z)=a-x+y-z\).
+\item
+  EJ-053: \(a-(x+y-z)=a-x-y+z\).
+\item
+  EJ-054: \(x-(-y+3+z)=x+y-3-z\).
+\item
+  EJ-055: \(x-(-2+y-z)=x+2-y+z\).
+\item
+  EJ-056: \(m-(-p-5+n)=m+p+5-n\).
+\item
+  EJ-057: \(a-(-4-b+c)=a+4+b-c\).
+\end{itemize}
+
+Las ocho verificaciones reconstruyen exactamente los enunciados originales.
+
+\textbf{Estado:} \nolinkurl{PRO-ALG-C02-EJ-050}--\texttt{057} = TRANSCRITOS + RESUELTOS + VERIFICADOS EN MARKDOWN.
+
+\textbf{Cierre de bloque:} \nolinkurl{PRO-ALG-C02-EJ-001}--\texttt{057} = \textbf{57/57 CERRADOS PROVISIONALMENTE}.

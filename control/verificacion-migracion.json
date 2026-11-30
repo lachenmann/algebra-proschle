@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-11-30",
+  "notas_migradas": 184,
+  "piezas_originales_conservadas": 238,
+  "paginas_transcritas": 45,
+  "soluciones_identificadas": 214,
+  "duplicados_ids_activos": 0,
+  "orden_paginas_impresas": "correcto",
+  "integridad_zip_originales": "CRC y bytes íntegros; tamaños coinciden con Drive",
+  "alcance": "Verificación de migración y tipografía. No constituye una nueva auditoría matemática.",
+  "compilacion": {
+    "algebra-proschle": {
+      "motor": "XeLaTeX",
+      "paginas": 107,
+      "desbordes": 0,
+      "caracteres_ausentes": 0
+    },
+    "expediente": {
+      "motor": "XeLaTeX",
+      "paginas": 84,
+      "desbordes": 0,
+      "caracteres_ausentes": 0
+    },
+    "antecedentes": {
+      "motor": "XeLaTeX",
+      "paginas": 117,
+      "desbordes": 0,
+      "caracteres_ausentes": 0
+    }
+  }
+}

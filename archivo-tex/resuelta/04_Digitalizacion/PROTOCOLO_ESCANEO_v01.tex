@@ -1,0 +1,139 @@
+% Documento importado: resuelta/04_Digitalizacion/PROTOCOLO_ESCANEO_v01.md
+% Fuente: https://docs.google.com/document/d/1Oi5YbQXUbxzKSIz-Eo2bKb6Jxn6terpl/edit?usp=drivesdk&ouid=112048658071900252983&rtpof=true&sd=true
+\section*{Protocolo de digitalización no destructiva v0.1}
+
+\subsection*{1. Principio}
+
+El ejemplar es una rústica de 477 páginas, papel económico y lomo susceptible a fatiga. La digitalización debe ser \textbf{no destructiva}: no deshojar, no forzar el lomo y no aplastar el libro a 180°.
+
+\subsection*{2. Captura recomendada}
+
+\begin{itemize}
+\tightlist
+\item
+  Captura cenital o cámara firmemente paralela a la página.
+\item
+  Apertura aproximada de 90°--120° según permita el lomo sin resistencia.
+\item
+  Iluminación uniforme, difusa y sin reflejos.
+\item
+  Evitar flash frontal.
+\item
+  Incluir todos los bordes de la hoja y un pequeño margen exterior.
+\item
+  Mantener foco uniforme desde margen interior a exterior.
+\item
+  Resolución objetivo del máster: equivalente a 600 dpi cuando el equipo lo permita.
+\item
+  Color: 24 bits.
+\item
+  Formato máster preferido: TIFF; alternativa aceptable: PNG sin pérdidas.
+\item
+  JPEG sólo como copia de trabajo o cuando sea la única opción de captura.
+\end{itemize}
+
+\subsection*{3. Orden de captura}
+
+No comenzar directamente en p.~1. Registrar en secuencia física:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  cubierta anterior;
+\item
+  reverso de cubierta anterior, si contiene información o marcas;
+\item
+  guardas / hojas en blanco relevantes;
+\item
+  portada y reverso;
+\item
+  página editorial/legal;
+\item
+  todos los preliminares;
+\item
+  pp.~impresas 1--477;
+\item
+  hojas finales no numeradas;
+\item
+  reverso de cubierta posterior;
+\item
+  cubierta posterior;
+\item
+  lomo, como captura adicional descriptiva.
+\end{enumerate}
+
+\subsection*{4. Nomenclatura}
+
+Cada imagen del máster recibe un número de secuencia:
+
+\nolinkurl{PRO-ALG97-S0001.tif} \nolinkurl{PRO-ALG97-S0002.tif} \texttt{…}
+
+La relación entre secuencia digital y paginación impresa se registra únicamente en \nolinkurl{LEDGER_PAGINAS_v01.md}.
+
+\subsection*{5. Flujo por página}
+
+Para cada imagen:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  verificar legibilidad y geometría;
+\item
+  registrar ID de scan;
+\item
+  identificar la página impresa o función preliminar;
+\item
+  transcribir diplomáticamente;
+\item
+  marcar fórmulas, figuras y elementos dudosos;
+\item
+  realizar segundo cotejo antes de cerrar;
+\item
+  integrar la transcripción al archivo de capítulo correspondiente.
+\end{enumerate}
+
+\subsection*{6. Tratamiento de imagen}
+
+El máster original nunca se sobrescribe. Cualquier corrección de perspectiva, dewarping, recorte, balance de blancos o contraste se produce como \textbf{derivado}.
+
+Convención sugerida:
+
+\begin{itemize}
+\tightlist
+\item
+  \nolinkurl{master/PRO-ALG97-S\#\#\#\#.tif}
+\item
+  \nolinkurl{derivados/PRO-ALG97-S\#\#\#\#-rect.png}
+\item
+  \nolinkurl{derivados/PRO-ALG97-S\#\#\#\#-bw.png} cuando haga falta para lectura.
+\end{itemize}
+
+\subsection*{7. OCR}
+
+El OCR puede proponer texto, pero:
+
+\begin{itemize}
+\tightlist
+\item
+  no decide signos algebraicos;
+\item
+  no decide exponentes;
+\item
+  no decide radicales o fracciones;
+\item
+  no decide numeración de ejercicios;
+\item
+  no decide letras visualmente ambiguas.
+\end{itemize}
+
+La autoridad es siempre la imagen.
+
+\subsection*{8. Estado de una página}
+
+Estados válidos:
+
+\nolinkurl{PENDIENTE\ →\ CAPTURADA\ →\ CONTROLADA\ →\ TRANSCRITA\ →\ COTEJADA\ →\ INTEGRADA}
+
+Una página sólo se marca \texttt{INTEGRADA} cuando su contenido está reflejado en la fuente Markdown canónica del capítulo o preliminar correspondiente.

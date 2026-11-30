@@ -1,0 +1,80 @@
+% Documento importado: resuelta/01_Editorial/Protocolo_editorial.md
+% Fuente: https://docs.google.com/document/d/1eTaQAu42VwkAknMLeCfFsG3L1cSgqJkP/edit?usp=drivesdk&ouid=112048658071900252983&rtpof=true&sd=true
+\section*{Protocolo editorial}
+
+\subsection*{Principio textual}
+
+El facsímil es autoridad. El OCR nunca decide una lectura matemática.
+
+\subsection*{Fuente editorial canónica}
+
+La bóveda de Obsidian en Markdown es la \textbf{fuente editorial activa y canónica} durante toda la fase de transcripción, cotejo, resolución y verificación.
+
+Ruta canónica actual del proyecto:
+
+\nolinkurl{/Google\ Drive/Obsidian/Vault/Matemática/Pröschle\ -\ Álgebra\ resuelta/}
+
+La antigua carpeta superior \texttt{Matemáticas} queda obsoleta para cualquier referencia futura; desde el 2026-09-14 la carpeta se denomina \texttt{Matemática}.
+
+Todo fragmento del texto de Pröschle debe fijarse primero de manera íntegra en una nota \texttt{.md}. Toda solución debe conservarse también en Markdown. Un resumen, ficha o derivado tipográfico no sustituye la transcripción fuente.
+
+\subsection*{Cadena canónica durante el trabajo de contenido}
+
+\nolinkurl{FACSIMIL\ →\ TRANSCRIPCIÓN\ MD\ EN\ OBSIDIAN\ →\ SEGUNDO\ COTEJO\ →\ NORMALIZACIÓN\ EDITORIAL\ →\ EJERCICIOS/IDS\ →\ SOLUCIONES\ MD\ →\ VERIFICACIÓN\ →\ LEDGER/MASTER/LOG}
+
+No se genera ni se compila LaTeX por cada sección o capítulo.
+
+\subsection*{Cierre de unidad en Obsidian}
+
+Una unidad puede marcarse \texttt{CERRADO\ PROVISIONAL} cuando:
+
+\begin{itemize}
+\tightlist
+\item
+  el texto está transcrito íntegramente desde el facsímil;
+\item
+  se realizó segundo cotejo;
+\item
+  fórmulas y notación fueron verificadas;
+\item
+  todos los ejercicios del bloque poseen ID estable;
+\item
+  todas las soluciones están desarrolladas y verificadas en Markdown;
+\item
+  erratas y decisiones editoriales pertinentes están registradas;
+\item
+  \nolinkurl{Exercise_Ledger}, máster e índice/log reflejan el mismo estado.
+\end{itemize}
+
+La compilación LaTeX \textbf{no forma parte} del cierre de una unidad durante esta fase.
+
+\subsection*{Fase final de producción LaTeX}
+
+Sólo después de cerrar el contenido integral del libro se ejecuta:
+
+\nolinkurl{OBSIDIAN\ CERRADO\ →\ GENERACIÓN\ LATEX\ →\ amsbook\ →\ COMPILACIÓN\ →\ QA\ TIPOGRÁFICO\ →\ PUBLICACIÓN}
+
+La clase final sigue siendo \texttt{amsbook}.
+
+Las versiones LaTeX v0.1--v0.4 producidas durante la inicialización se conservan como \textbf{instantáneas históricas/prototipos}. No son la fuente canónica y no deben actualizarse sección por sección.
+
+\subsection*{Soluciones}
+
+Preferir primero métodos disponibles en la posición pedagógica del libro; añadir métodos modernos sólo como alternativa explícita.
+
+\subsection*{Principio de separación}
+
+Mantener siempre separadas:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  transcripción de Pröschle;
+\item
+  intervención editorial;
+\item
+  solución nueva;
+\item
+  comentario pedagógico.
+\end{enumerate}

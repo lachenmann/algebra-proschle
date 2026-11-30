@@ -1,0 +1,60 @@
+% Documento importado: critica/02_Aparato/POLITICA_ILUSTRACIONES.md
+% Fuente: https://docs.google.com/document/d/1sFEFWlOMkqZLi-4zTDAmlUaq2HDjT43z/edit?usp=drivesdk&ouid=112048658071900252983&rtpof=true&sd=true
+\section*{Política de ilustraciones --- Pröschle Álgebra}
+
+\subsection*{Regla general}
+
+\textbf{Todas las ilustraciones del libro serán rehechas.} Ninguna figura del facsímil se reutilizará como ilustración final de la edición Matemática Abierta/LaTeX.
+
+\subsection*{Capas}
+
+Para cada figura se conservan separadamente:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{testimonio:} captura de la figura impresa en el ejemplar físico;
+\item
+  \textbf{descripción crítica:} contenido, rótulos, geometría, relación con el texto y peculiaridades;
+\item
+  \textbf{ID estable:} \nolinkurl{PRO-ALG97-Fxxx};
+\item
+  \textbf{redibujo editorial:} versión nueva y limpia;
+\item
+  \textbf{QA:} comprobación contra el testimonio.
+\end{enumerate}
+
+\subsection*{Técnica preferida}
+
+\begin{itemize}
+\tightlist
+\item
+  rectas, ejes, diagramas algebraicos y geometría simple: \textbf{TikZ};
+\item
+  diagramas que convenga mantener como activo independiente: \textbf{SVG vectorial};
+\item
+  raster sólo cuando la naturaleza de la imagen lo exija.
+\end{itemize}
+
+\subsection*{Principios}
+
+\begin{itemize}
+\tightlist
+\item
+  Fidelidad matemática antes que imitación tipográfica.
+\item
+  Conservar todos los puntos, letras, signos, escalas y relaciones semánticas del original.
+\item
+  No perpetuar deformaciones de perspectiva, manchas o desgaste del facsímil.
+\item
+  No corregir silenciosamente una posible errata gráfica: documentarla primero y decidir en aparato.
+\item
+  El redibujo puede modernizar grosor de línea, tipografía y espaciado sin alterar el contenido.
+\item
+  Cada figura final debe ser reproducible desde fuente editable.
+\end{itemize}
+
+\subsection*{Flujo}
+
+\nolinkurl{FIGURA\ EN\ FACSÍMIL\ →\ INVENTARIO\ →\ DESCRIPCIÓN\ →\ REDIBUJO\ →\ COTEJO\ →\ ACTIVO\ VECTORIAL\ →\ LATEX}

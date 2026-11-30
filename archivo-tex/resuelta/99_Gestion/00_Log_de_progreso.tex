@@ -1,0 +1,923 @@
+% Documento importado: resuelta/99_Gestion/00_Log_de_progreso.md
+% Fuente: https://docs.google.com/document/d/1D11Xm7cs3n_dEo8KD3Zr7fjdLkJ8fGOE/edit?usp=drivesdk&ouid=112048658071900252983&rtpof=true&sd=true
+\section*{Log de progreso}
+
+\subsection*{2026-09-13 --- Inicialización}
+
+\begin{itemize}
+\tightlist
+\item
+  localizadas dos copias en Google Drive: facsímil y OCR;
+\item
+  fijado \texttt{amsbook} como clase canónica;
+\item
+  creada arquitectura LaTeX v0.1;
+\item
+  compilación local verificada con \texttt{latexmk};
+\item
+  creado sistema de IDs \nolinkurl{PRO-ALG-Cxx-EJ-xxx};
+\item
+  creado aparato de notación, erratas y decisiones;
+\item
+  creado workflow de GitHub Actions para compilación;
+\item
+  repositorio público preparado conceptualmente como \nolinkurl{lachenmann/proschle-algebra-resuelta};
+\item
+  creación efectiva del repositorio pendiente porque el conector GitHub actual no expone \texttt{create\ repository}.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C01 §§1--2 + ejercicios 001--024}
+
+\begin{itemize}
+\tightlist
+\item
+  cerrado el mapa de C01: pp.~impresas 13--32;
+\item
+  inventario preliminar: 83 ejercicios;
+\item
+  transcritos críticamente §§1--2 desde facsímil;
+\item
+  asignados IDs \nolinkurl{PRO-ALG-C01-EJ-001}--\texttt{024};
+\item
+  resueltos y verificados los 24 ejercicios;
+\item
+  actualizado \nolinkurl{Exercise_Ledger};
+\item
+  incorporada regla explícita \nolinkurl{OBSIDIAN\ →\ LATEX\ →\ COMPILACIÓN/QA\ →\ OBSIDIAN};
+\item
+  compilación \texttt{amsbook} aprobada: 19 páginas;
+\item
+  QA visual del PDF sin clipping, solapamientos ni glifos rotos;
+\item
+  generado paquete fuente v0.2.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C01 §3 + ejercicios 025--042}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrito §3 \texttt{Expresiones\ algebraicas;\ paréntesis}, pp.~impresas 20--24;
+\item
+  segundo cotejo visual realizado sobre renderizado de alta resolución;
+\item
+  inventariada segunda serie impresa 1--18 de pp.~24--26;
+\item
+  asignados IDs \nolinkurl{PRO-ALG-C01-EJ-025}--\texttt{042};
+\item
+  resueltos y verificados los 18 ejercicios;
+\item
+  resultados numéricos recalculados independientemente;
+\item
+  actualizado ledger: 42/83 ejercicios de C01 completos;
+\item
+  avance por ejercicios C01: 50,6 \%;
+\item
+  compilación \texttt{amsbook} aprobada: 25 páginas;
+\item
+  QA visual de las páginas nuevas aprobado;
+\item
+  siguiente blanco: §4 \texttt{Números\ relativos}.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C01 §4 + ejercicios 043--051}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrito íntegramente §4 \texttt{Números\ relativos}, pp.~impresas 26--30, en Markdown de Obsidian;
+\item
+  fijada regla: el resumen de capítulo no sustituye la transcripción fuente \texttt{.md};
+\item
+  reconstruidas las figuras 1 y 2 de la recta orientada en LaTeX/TikZ y esquemáticamente en Markdown;
+\item
+  inventariada la serie impresa 1--9 de pp.~29--30;
+\item
+  asignados IDs \nolinkurl{PRO-ALG-C01-EJ-043}--\texttt{051};
+\item
+  resueltos y verificados los nueve ejercicios;
+\item
+  recalculadas independientemente las distancias de \texttt{EJ-044} y \texttt{EJ-045} y los recorridos de \texttt{EJ-046};
+\item
+  actualizado ledger: 51/83 ejercicios de C01 completos;
+\item
+  avance por ejercicios C01: 61,4 \%;
+\item
+  compilación \texttt{amsbook} aprobada: 28 páginas;
+\item
+  QA visual de texto, figuras y soluciones aprobado;
+\item
+  siguiente blanco: §5 \texttt{Términos\ semejantes}.
+\end{itemize}
+
+\subsection*{2026-09-13 --- Cambio de protocolo: Obsidian primero, LaTeX al final}
+
+\begin{itemize}
+\tightlist
+\item
+  se restablece el protocolo general usado en los libros de la bóveda;
+\item
+  la fuente editorial activa pasa a ser exclusivamente Markdown/Obsidian durante la fase de contenido;
+\item
+  se suspende la generación y compilación iterativa de LaTeX por sección o capítulo;
+\item
+  la cadena activa queda: \nolinkurl{FACSIMIL\ →\ TRANSCRIPCIÓN\ MD\ →\ SEGUNDO\ COTEJO\ →\ NORMALIZACIÓN\ →\ EJERCICIOS/IDS\ →\ SOLUCIONES\ MD\ →\ VERIFICACIÓN\ →\ LEDGER/MASTER/LOG};
+\item
+  LaTeX \texttt{amsbook} se generará sólo cuando el contenido integral del libro esté cerrado;
+\item
+  las instantáneas LaTeX v0.1--v0.4 quedan conservadas como prototipos históricos y no se actualizan durante la fase editorial;
+\item
+  §5 de C01 se trabajará exclusivamente en Markdown/Obsidian.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C01 §5 + ejercicios 052--083}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrito íntegramente §5 \texttt{Términos\ semejantes}, pp.~impresas 30--32, en Markdown de Obsidian;
+\item
+  realizado segundo cotejo visual contra el facsímil, con control reforzado de los ejercicios fraccionarios y decimales;
+\item
+  asignados IDs \nolinkurl{PRO-ALG-C01-EJ-052}--\texttt{083};
+\item
+  resueltos y verificados los 32 ejercicios;
+\item
+  actualizado \nolinkurl{Exercise_Ledger} hasta \texttt{EJ-083};
+\item
+  C01 queda con \textbf{83/83 ejercicios completos = 100 \%};
+\item
+  C01 pasa a estado \textbf{CERRADO PROVISIONAL EN OBSIDIAN};
+\item
+  no se generó ni compiló LaTeX, conforme al protocolo vigente.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C02 mapa + A. Adición}
+
+\begin{itemize}
+\tightlist
+\item
+  fijadas las fronteras de C02: pp.~impresas 33--50;
+\item
+  confirmado que C03 \texttt{Multiplicación} comienza en la p.~impresa 51;
+\item
+  cartografiada la estructura completa: A. Adición, B. Sustracción y C. Ecuaciones;
+\item
+  inventario preliminar de C02: \textbf{131 ejercicios} = 57 de adición/sustracción + 51 ecuaciones + 23 problemas;
+\item
+  registrada anomalía de numeración: el testimonio salta de §6 a §8 y no muestra §7;
+\item
+  transcrita y cotejada A. Adición: §6 \texttt{Definición}, §8 \texttt{Sumar\ un\ monomio}, §9 \texttt{Sumar\ un\ polinomio};
+\item
+  reconstruidas esquemáticamente en Markdown las figuras 3 y 4;
+\item
+  creado \nolinkurl{C02_Adicion_y_sustraccion.md} como mapa de capítulo;
+\item
+  creado \nolinkurl{C02_A_Adicion.md} como transcripción fuente íntegra del bloque;
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: B. Sustracción (§§10--14), pp.~impresas 36--41.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C02 B. Sustracción (§§10--14)}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrita íntegramente B. \texttt{Sustracción} en \nolinkurl{C02_B_Sustraccion.md};
+\item
+  segundo cotejo realizado directamente contra el facsímil en alta resolución;
+\item
+  fijados §10 \texttt{Definición}, §11 \texttt{Restar\ un\ monomio}, §12 \texttt{Restar\ una\ suma}, §13 \texttt{Restar\ una\ diferencia} y §14 \texttt{Restar\ un\ polinomio};
+\item
+  corregida la frontera interna: la teoría de B. Sustracción ocupa pp.~impresas \textbf{36--40}; la p.~41 abre \texttt{Ejercicios};
+\item
+  preservadas literalmente las formulaciones históricas de los teoremas, separándolas de cualquier modernización editorial futura;
+\item
+  C02 A y B quedan \textbf{CERRADAS PROVISIONALMENTE EN MARKDOWN};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: fijar los 57 ejercicios de adición/sustracción, pp.~impresas 41--44, con IDs \nolinkurl{PRO-ALG-C02-EJ-001}--\texttt{057}.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C02 ejercicios 001--057 --- fijación crítica}
+
+\begin{itemize}
+\tightlist
+\item
+  fijado íntegramente el primer bloque de ejercicios de C02, pp.~impresas 41--44;
+\item
+  localizados y cotejados visualmente \textbf{57/57} ejercicios;
+\item
+  asignados IDs estables \nolinkurl{PRO-ALG-C02-EJ-001}--\texttt{057};
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Ejercicios_001_057.md} con los enunciados fuente completos;
+\item
+  control reforzado de exponentes, fracciones mixtas, decimales y paréntesis múltiples en los ejercicios 4, 9--10, 16, 28--29, 33 y 41--49;
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: 57 enunciados de C02 marcados \texttt{FIJADO\ —\ SOLUCIÓN\ PENDIENTE};
+\item
+  soluciones del bloque: \textbf{0/57};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: resolver \nolinkurl{PRO-ALG-C02-EJ-001}--\texttt{010} en Markdown y verificar resultados.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C02 soluciones 001--010}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos exhaustivamente \nolinkurl{PRO-ALG-C02-EJ-001}--\texttt{010}, todos correspondientes a la p.~impresa 41;
+\item
+  ejercicios 1--4: sumas de polinomios por agrupación de términos semejantes;
+\item
+  ejercicios 5--8: sustracciones con distribución explícita del signo menos;
+\item
+  ejercicios 9--10: operaciones compuestas entre cuatro polinomios, resueltas mediante sumas parciales;
+\item
+  realizada verificación independiente por vectores de coeficientes en bases monomiales fijas;
+\item
+  resultados de las dos pasadas coinciden en los diez ejercicios;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_001_010.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: \textbf{10/57} ejercicios del primer bloque C02 resueltos y verificados;
+\item
+  avance de C02 por inventario preliminar: \textbf{10/131 = 7,6 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{93};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-011}--\texttt{020}.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C02 soluciones 011--020}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos exhaustivamente \nolinkurl{PRO-ALG-C02-EJ-011}--\texttt{020}, correspondientes a la p.~impresa 42;
+\item
+  ejercicios 11--17: eliminación de paréntesis con suma y reducción de términos semejantes, incluyendo fracciones y decimales;
+\item
+  ejercicios 18--20: sustracción de paréntesis, con control explícito del cambio de signos;
+\item
+  realizada verificación independiente por recálculo aritmético y vectores de coeficientes;
+\item
+  los diez resultados coinciden en ambas pasadas;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_011_020.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: \textbf{20/57} ejercicios del primer bloque C02 resueltos y verificados;
+\item
+  avance del primer bloque: \textbf{20/57 = 35,1 \%};
+\item
+  avance de C02 por inventario preliminar: \textbf{20/131 = 15,3 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{103};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-021}--\texttt{030}.
+\end{itemize}
+
+\subsection*{2026-09-13 --- C02 soluciones 021--030}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos exhaustivamente \nolinkurl{PRO-ALG-C02-EJ-021}--\texttt{030}, correspondientes a la p.~impresa 42;
+\item
+  ejercicios 21--27: sustracción de polinomios y eliminación de paréntesis con términos enteros y decimales;
+\item
+  ejercicios 28--29: fracciones y números mixtos, reducidos a coeficientes racionales exactos;
+\item
+  ejercicio 30: cadena de dos sustracciones parentéticas, con anulación completa del término en \texttt{a} y resultado final \texttt{b};
+\item
+  realizada verificación independiente por vectores de coeficientes;
+\item
+  los diez resultados coinciden en ambas pasadas;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_021_030.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: \textbf{30/57} ejercicios del primer bloque C02 resueltos y verificados;
+\item
+  avance del primer bloque: \textbf{30/57 = 52,6 \%};
+\item
+  avance de C02 por inventario preliminar: \textbf{30/131 = 22,9 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{113};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-031}--\texttt{040}.
+\end{itemize}
+
+\subsection*{2026-09-14 --- Cambio de nombre de carpeta de bóveda}
+
+\begin{itemize}
+\tightlist
+\item
+  la carpeta superior de la bóveda cambió de \texttt{Matemáticas} a \texttt{Matemática};
+\item
+  la ruta canónica del proyecto pasa a ser \nolinkurl{/Google\ Drive/Obsidian/Vault/Matemática/Pröschle\ -\ Álgebra\ resuelta/};
+\item
+  se conserva la misma estructura interna del proyecto y los mismos IDs de archivos;
+\item
+  toda referencia futura a la ruta de la bóveda debe usar \texttt{Matemática}, no \texttt{Matemáticas}.
+\end{itemize}
+
+\subsection*{2026-09-14 --- C02 soluciones 031--040}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos exhaustivamente \nolinkurl{PRO-ALG-C02-EJ-031}--\texttt{040}, correspondientes a la p.~impresa 42;
+\item
+  el bloque exige control sistemático de signos en múltiples sustracciones parentéticas;
+\item
+  \texttt{EJ-031}, \texttt{032}, \texttt{033}, \texttt{036} y \texttt{038} presentan anulaciones completas de uno o más grupos de términos;
+\item
+  \texttt{EJ-040} fue resuelto de adentro hacia afuera, preservando la jerarquía paréntesis → llaves → corchetes, con resultado final \texttt{a-b};
+\item
+  realizada verificación independiente por vectores de coeficientes y reducción estructural;
+\item
+  los diez resultados coinciden en ambas pasadas;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_031_040.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: \textbf{40/57} ejercicios del primer bloque C02 resueltos y verificados;
+\item
+  avance del primer bloque: \textbf{40/57 = 70,2 \%};
+\item
+  avance de C02 por inventario preliminar: \textbf{40/131 = 30,5 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{123};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco natural: \nolinkurl{PRO-ALG-C02-EJ-041}--\texttt{049} (p.~impresa 43).
+\end{itemize}
+
+\subsection*{2026-09-15 --- C02 soluciones 041--049}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos exhaustivamente \nolinkurl{PRO-ALG-C02-EJ-041}--\texttt{049}, correspondientes a la p.~impresa 43;
+\item
+  ejercicios 41--47: paréntesis, corchetes y llaves anidados, resueltos de adentro hacia afuera con control explícito de signos;
+\item
+  ejercicios 48--49: números mixtos, fracciones y decimales convertidos a racionales exactos antes de reducir;
+\item
+  \texttt{EJ-048} se reduce a \nolinkurl{1/2\ a\ +\ b\ -\ x};
+\item
+  \texttt{EJ-049} se reduce a \nolinkurl{-1/6\ x\ +\ 1/2\ y\ +\ 5/14\ z};
+\item
+  realizada verificación independiente mediante vectores de coeficientes y recálculo racional exacto;
+\item
+  los nueve resultados coinciden en ambas pasadas;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_041_049.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: \textbf{49/57} ejercicios del primer bloque C02 resueltos y verificados;
+\item
+  avance del primer bloque: \textbf{49/57 = 86,0 \%};
+\item
+  avance de C02 por inventario preliminar: \textbf{49/131 = 37,4 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{132};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-050}--\texttt{057}, con los que se cerrará el primer bloque de 57 ejercicios.
+\end{itemize}
+
+\subsection*{2026-09-15 --- C02 soluciones 050--057 y cierre del primer bloque}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos y verificados \nolinkurl{PRO-ALG-C02-EJ-050}--\texttt{057}, correspondientes a la p.~impresa 44;
+\item
+  consigna del bloque: encerrar todos los términos menos el primero en un único sustraendo;
+\item
+  método aplicado: invertir dentro del sustraendo el signo de cada término posterior al primero y verificar reabriendo el paréntesis;
+\item
+  las ocho verificaciones reconstruyen exactamente las expresiones de partida;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_050_057.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger}: \textbf{57/57} ejercicios del primer bloque C02 resueltos y verificados;
+\item
+  primer bloque de C02 (\nolinkurl{PRO-ALG-C02-EJ-001}--\texttt{057}): \textbf{CERRADO PROVISIONAL --- 100 \%};
+\item
+  avance de C02 por inventario preliminar: \textbf{57/131 = 43,5 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{140};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: abrir \textbf{C. Ecuaciones}, transcribir y cotejar §15 y fijar el bloque de ecuaciones 1--51 en Markdown antes de resolverlo.
+\end{itemize}
+
+\subsection*{2026-09-15 --- C02 §15 teoría inicial + ecuaciones 058--108}
+
+\begin{itemize}
+\tightlist
+\item
+  abierta formalmente \textbf{C. Ecuaciones} desde el facsímil canónico;
+\item
+  transcrita y sometida a segundo cotejo la teoría inicial de §15 en pp.~impresas 44--46;
+\item
+  fijadas las definiciones de identidad, ecuación, incógnita, solución/raíz, forma normal y ecuación de primer grado;
+\item
+  preservado el axioma: «Si a cantidades iguales se suman o se les restan cantidades iguales, se obtienen resultados iguales»;
+\item
+  creado \nolinkurl{03_Capitulos/C02_C_Ecuaciones.md};
+\item
+  localizadas, transcritas y cotejadas \textbf{51/51 ecuaciones} de pp.~impresas 46--47;
+\item
+  asignados IDs \nolinkurl{PRO-ALG-C02-EJ-058}--\texttt{108};
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Ecuaciones_058_108.md};
+\item
+  actualizado \nolinkurl{Exercise_Ledger} con 51 filas nuevas en estado \texttt{FIJADO\ —\ SOLUCIÓN\ PENDIENTE};
+\item
+  enunciados fijados en C02: \textbf{108/131}; ejercicios resueltos de C02 permanecen en \textbf{57/131};
+\item
+  ejercicios resueltos totales del proyecto permanecen en \textbf{140};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: subbloque \textbf{Problemas} de §15, pp.~47--50, con IDs \nolinkurl{PRO-ALG-C02-EJ-109}--\texttt{131}.
+\end{itemize}
+
+\subsection*{2026-09-16 --- C02 §15 Problemas 109--131 --- FIJACIÓN COMPLETA DEL CAPÍTULO II}
+
+\begin{itemize}
+\tightlist
+\item
+  completada la transcripción y segundo cotejo de la exposición metodológica de \texttt{Problemas} en pp.~impresas 47--48;
+\item
+  fijadas las tres etapas propuestas por Pröschle: indicar la incógnita, plantear la ecuación y resolverla;
+\item
+  conservada la definición histórica de \texttt{plantear\ una\ ecuación} y la observación sobre la discusión de la solución;
+\item
+  transcrito y cotejado el ejemplo del precio de un metro de género con notación monetaria histórica \texttt{E°};
+\item
+  localizados, transcritos y cotejados \textbf{23/23 problemas} de pp.~impresas 48--50;
+\item
+  asignados IDs \nolinkurl{PRO-ALG-C02-EJ-109}--\texttt{131};
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Problemas_109_131.md};
+\item
+  actualizado \nolinkurl{03_Capitulos/C02_C_Ecuaciones.md} con la metodología y el ejemplo;
+\item
+  \nolinkurl{Exercise_Ledger} ampliado hasta \nolinkurl{PRO-ALG-C02-EJ-131};
+\item
+  inventario de C02 cerrado en \textbf{131/131 enunciados fijados y cotejados};
+\item
+  ejercicios resueltos de C02 permanecen en \textbf{57/131}; quedan pendientes 51 ecuaciones y 23 problemas;
+\item
+  ejercicios resueltos totales del proyecto permanecen en \textbf{140};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: resolver \nolinkurl{PRO-ALG-C02-EJ-058}--\texttt{067} y verificar cada raíz por sustitución.
+\end{itemize}
+
+\subsection*{2026-09-16 --- C02 ecuaciones 058--067}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltas \nolinkurl{PRO-ALG-C02-EJ-058}--\texttt{067}, correspondientes a las ecuaciones impresas 1--10 de la p.~46;
+\item
+  se usaron únicamente transposición, suma/resta de cantidades iguales y reducción, conforme al §15;
+\item
+  raíces obtenidas: \texttt{7,\ 10,\ 11,\ 20,\ 3,\ 16,\ 21,\ 14,\ 6,\ 28};
+\item
+  las diez raíces fueron verificadas por sustitución directa en la ecuación original;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_058_067.md};
+\item
+  \nolinkurl{Exercise_Ledger} actualizado: ecuaciones \textbf{10/51 resueltas y verificadas};
+\item
+  avance de C02 por ejercicios: \textbf{67/131 = 51,1 \%};
+\item
+  ejercicios resueltos totales del proyecto: \textbf{150};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-068}--\texttt{077} (ecuaciones impresas 11--20).
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 ecuaciones 068--077}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltas \nolinkurl{PRO-ALG-C02-EJ-068}--\texttt{077}, ecuaciones impresas 11--20 de la p.~46;
+\item
+  aplicadas reducción, suma/resta de cantidades iguales y transposición conforme al §15;
+\item
+  raíces: \texttt{11,\ 7,\ 0,\ 8,\ 46,\ 17,\ 8,\ -1,\ a+b,\ a-b};
+\item
+  las diez raíces se verificaron por sustitución en la ecuación original; los dos últimos controles son identidades simbólicas para parámetros \texttt{a} y \texttt{b};
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_068_077.md} y actualizado el ledger, el máster, el mapa C02, la nota de §15 y el índice;
+\item
+  avance: ecuaciones \textbf{20/51}, C02 \textbf{77/131 = 58,8 \%}, proyecto \textbf{160 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-078}--\texttt{087} (ecuaciones impresas 21--30).
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 ecuaciones 078--087}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltas \nolinkurl{PRO-ALG-C02-EJ-078}--\texttt{087}, ecuaciones impresas 21--30 de las pp.~46--47;
+\item
+  aplicadas reducción, transposición y operaciones iguales en ambos miembros; en la forma normal \texttt{ax=b} se usó la división por el coeficiente prevista en §15;
+\item
+  raíces: \texttt{m+n,\ p-q,\ a,\ c-d,\ 7,\ 4,\ 10,\ 8,\ 5,\ -12};
+\item
+  las diez sustituciones en las ecuaciones originales produjeron identidades, cuatro de ellas simbólicas;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_078_087.md} y actualizados ledger, máster, mapa C02, nota de §15 e índice;
+\item
+  avance: ecuaciones \textbf{30/51}, C02 \textbf{87/131 = 66,4 \%}, proyecto \textbf{170 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-088}--\texttt{097} (ecuaciones impresas 31--40).
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 ecuaciones 088--097}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltas \nolinkurl{PRO-ALG-C02-EJ-088}--\texttt{097}, ecuaciones impresas 31--40 de la p.~47;
+\item
+  se usaron reducción, transposición, resolución de paréntesis y división por coeficiente no nulo conforme al §15;
+\item
+  raíces numéricas: \texttt{10,\ 12,\ 10,\ -14,\ 3,\ 5} (impresos 31--35 y 40);
+\item
+  en los impresos 36--39 se discutieron todos los casos de parámetros, incluidos coeficiente nulo, infinitas raíces y ausencia de raíz;
+\item
+  las diez verificaciones por sustitución se hicieron en los enunciados originales;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_088_097.md} y actualizados ledger, máster, mapa C02, nota §15 e índice;
+\item
+  avance: ecuaciones \textbf{40/51}, C02 \textbf{97/131 = 74,0 \%}, proyecto \textbf{180 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-098}--\texttt{107} (ecuaciones impresas 41--50).
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 ecuaciones 098--107}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltas \nolinkurl{PRO-ALG-C02-EJ-098}--\texttt{107}, ecuaciones impresas 41--50 de la p.~47;
+\item
+  se resolvieron primero los paréntesis, corchetes y llaves, luego se redujeron términos y se aisló la incógnita con operaciones del §15;
+\item
+  raíces: \nolinkurl{6,\ 2,\ 34/21,\ 8,\ 5,\ 7,\ 10/3,\ 3,\ a-b,\ a};
+\item
+  las diez sustituciones en las ecuaciones originales produjeron identidades, dos simbólicas;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_098_107.md} y actualizados ledger, máster, mapa C02, nota de §15 e índice;
+\item
+  avance: ecuaciones \textbf{50/51}, C02 \textbf{107/131 = 81,7 \%}, proyecto \textbf{190 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: \nolinkurl{PRO-ALG-C02-EJ-108} (ecuación impresa 51); después, problemas \texttt{109}--\texttt{131}.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 ecuación 108 y cierre provisional del banco}
+
+\begin{itemize}
+\tightlist
+\item
+  resuelta \nolinkurl{PRO-ALG-C02-EJ-108}, ecuación impresa 51 de la p.~47;
+\item
+  se resolvieron los paréntesis, se redujeron términos y se obtuvo \texttt{x=b} sin condiciones adicionales sobre \texttt{a,b};
+\item
+  la sustitución en ambos miembros originales produjo la identidad \texttt{2a=2a};
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Solucion_108.md} y actualizados ledger, máster, mapa C02, nota §15 e índice;
+\item
+  banco de ecuaciones \texttt{058}--\texttt{108}: \textbf{51/51 resueltas y verificadas --- CERRADO PROVISIONAL};
+\item
+  avance de C02: \textbf{108/131 = 82,4 \%}; total del proyecto: \textbf{191 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: problemas \nolinkurl{PRO-ALG-C02-EJ-109}--\texttt{118} (impresos 1--10), dentro del bloque \texttt{109}--\texttt{131}.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 problemas 109--118}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos \nolinkurl{PRO-ALG-C02-EJ-109}--\texttt{118}, problemas impresos 1--10 de las pp.~48--49;
+\item
+  para cada problema se fijaron incógnita, planteamiento, resolución y sustitución en las condiciones originales, siguiendo §15;
+\item
+  resultados: \nolinkurl{417,\ 414,\ 0,316,\ 4,995,\ q-p,\ a+3,\ 15,\ 24,\ 18,\ 84};
+\item
+  las diez verificaciones resultaron satisfactorias, dos de ellas identidades literales; se explicitó el alcance de los paréntesis en el impreso 10;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_Problemas_109_118.md} y actualizados ledger, máster, mapa C02, nota §15 e índice;
+\item
+  avance: problemas \textbf{10/23}, C02 \textbf{118/131 = 90,1 \%}, proyecto \textbf{201 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: problemas \nolinkurl{PRO-ALG-C02-EJ-119}--\texttt{128} (impresos 11--20).
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 problemas 119--128}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos \nolinkurl{PRO-ALG-C02-EJ-119}--\texttt{128}, problemas impresos 11--20 de las pp.~49--50;
+\item
+  para cada uno se consignaron incógnita, ecuación, resolución, respuesta y verificación de las condiciones originales; se discutieron las restricciones de ángulos, cantidades enteras, edades, dinero y tiempo cuando correspondía;
+\item
+  resultados: ángulos \texttt{44⅔°,\ 60⅔°,\ 74⅔°}; alumnos \texttt{88,\ 44,\ 22}; pares \texttt{84,\ 86,\ 88}; impares \texttt{71,\ 73,\ 75,\ 77}; edades \texttt{3,\ 33,\ 64}; reparto \texttt{E°\ 16\ 200} y \texttt{E°\ 5\ 400}; reparto \texttt{E°\ 80,\ 60,\ 40}; números \texttt{124,\ 94}; números \texttt{37,\ 35,\ 28}; alcance \texttt{4\ días};
+\item
+  creadas \nolinkurl{02_Ejercicios/C02_Soluciones_Problemas_119_128.md} y actualizaciones de ledger, máster, mapa C02, nota §15 e índice;
+\item
+  avance: problemas \textbf{20/23}, C02 \textbf{128/131 = 97,7 \%}, proyecto \textbf{211 ejercicios resueltos y verificados};
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: problemas \nolinkurl{PRO-ALG-C02-EJ-129}--\texttt{131} (impresos 21--23), cierre provisional de C02.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C02 problemas 129--131 y cierre provisional del capítulo}
+
+\begin{itemize}
+\tightlist
+\item
+  resueltos \nolinkurl{PRO-ALG-C02-EJ-129}--\texttt{131}, problemas impresos 21--23 de la p.~50;
+\item
+  resultados: encuentro de trenes a \texttt{294\ km\ de\ A} y \texttt{259\ km\ de\ B} tras \texttt{7\ horas}; ciclista alcanza al prisionero a las \texttt{3\ P.\ M.} a \texttt{60\ km\ de\ A}; \texttt{8} billetes de E° 1 y \texttt{32} billetes de E° 5;
+\item
+  comprobadas en cada enunciado las distancias, velocidades, tiempos, cantidades y restricciones pertinentes;
+\item
+  creado \nolinkurl{02_Ejercicios/C02_Soluciones_Problemas_129_131.md}; actualizados ledger, máster, mapa C02, nota §15 e índice;
+\item
+  auditoría de inventario: \textbf{131 IDs distintos}, desglosados en 57 ejercicios de operaciones, 51 ecuaciones y 23 problemas; todas las filas del ledger con enunciado cotejado, solución y verificación \texttt{SÍ};
+\item
+  capítulo II: \textbf{131/131 = 100 \% resueltos y verificados --- CERRADO PROVISIONAL EN OBSIDIAN};
+\item
+  total del proyecto: \textbf{214 ejercicios resueltos y verificados} (\texttt{83} C01 + \texttt{131} C02);
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: Capítulo III, abrir y cotejar desde el facsímil antes de resolver.
+\end{itemize}
+
+\subsection*{2026-09-23 --- apertura de C03 y fijación de §16}
+
+\begin{itemize}
+\tightlist
+\item
+  descargado e inspeccionado visualmente el facsímil canónico; C03 inicia en p.~impresa 51, digital 27 derecha, y termina en p.~impresa 74, digital 39 izquierda; C04 comienza en p.~75;
+\item
+  transcrito y sometido a segundo cotejo §16 «Definición» en pp.~51--52, con sus fórmulas, términos históricos y la conclusión de que el producto es función de cada factor;
+\item
+  registrada la figura 5 con equivalencia textual explícitamente editorial, conservando el facsímil como testimonio de la figura;
+\item
+  creados \nolinkurl{03_Capitulos/C03_Multiplicacion.md} y \nolinkurl{03_Capitulos/C03_S16_Definicion.md}; actualizados máster e índice;
+\item
+  el inventario de ejercicios C03, sus IDs y soluciones siguen pendientes; el total cerrado del proyecto permanece \textbf{214} (C01 83 + C02 131);
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: §17 desde p.~52 y continuación secuencial de la transcripción/cotejo de C03.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C03 §§17--19}
+
+\begin{itemize}
+\tightlist
+\item
+  transcritos y sometidos a segundo cotejo §§17--19 desde el facsímil, pp.~impresas 52--53, página digital 28;
+\item
+  preservado el arreglo de sumas en columnas de §17, los ejemplos de producto negativo y moneda E° de §18, y los dos desarrollos de producto de §19;
+\item
+  fijados diez enunciados breves de práctica (cuatro en §18, seis en §19), sin asignar aún IDs, pendientes del inventario completo del capítulo;
+\item
+  creado \nolinkurl{03_Capitulos/C03_S17_S19_Factores_y_producto.md}; actualizados mapa C03, máster e índice;
+\item
+  total de soluciones verificadas del proyecto permanece \textbf{214}; no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: §20 desde el pie de p.~53.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C03 §20, potencias de igual base}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrito íntegramente §20, pp.~impresas 53--54, desde el facsímil canónico;
+\item
+  segundo cotejo visual realizado sobre los exponentes, la definición de base y exponente y el ejemplo \(a^4\cdot a^3=a^7\);
+\item
+  fijados seis enunciados de práctica con su numeración impresa, sin asignar todavía IDs estables;
+\item
+  actualizados mapa de C03, máster e índice; inventario, soluciones y ledger C03 continúan pendientes;
+\item
+  total de ejercicios resueltos y verificados del proyecto: \textbf{214} (C01 83/83; C02 131/131; C03 0);
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: §21 «Multiplicar monomios», pp.~impresas 54--55.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C03 §21, multiplicar monomios}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrito íntegramente §21, pp.~impresas 54--55, desde el facsímil canónico;
+\item
+  segundo cotejo visual realizado sobre exponentes, ejemplo de multiplicación, regla para monomios y observación de asociatividad;
+\item
+  fijados cuatro enunciados de práctica con su numeración impresa, sin asignar todavía IDs estables;
+\item
+  actualizados mapa de C03, máster e índice; inventario, soluciones y ledger C03 continúan pendientes;
+\item
+  total de ejercicios resueltos y verificados del proyecto: \textbf{214} (C01 83/83; C02 131/131; C03 0);
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: §22 «Multiplicar un polinomio por un monomio», desde p.~impresa 55.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C03 §22, polinomio por monomio}
+
+\begin{itemize}
+\tightlist
+\item
+  transcrito íntegramente §22, pp.~impresas 55--56, desde el facsímil canónico;
+\item
+  cotejados la doble lectura del área del rectángulo, el desarrollo para \(h=3\), la regla y cuatro enunciados impresos;
+\item
+  descrita editorialmente la figura 6 en una capa diferenciada de la transcripción fuente;
+\item
+  conservadas las dos abreviaturas impresas «rec.» y «rect.»; IDs de los cuatro ejercicios pendientes del inventario completo de C03;
+\item
+  actualizados mapa de C03, máster e índice; soluciones y ledger C03 continúan pendientes;
+\item
+  total de ejercicios resueltos y verificados del proyecto: \textbf{214} (C01 83/83; C02 131/131; C03 0);
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: §23 «Convertir un polinomio en un producto o sacar factor común», desde p.~impresa 56.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C03 §§23--30 e inventario estructural}
+
+\begin{itemize}
+\tightlist
+\item
+  transcritos los desarrollos teóricos y ejercicios locales de §§23--29, pp.~impresas 56--63; descritas editorialmente las figuras 7--10;
+\item
+  transcrita y cotejada la exposición de §30, p.~69, incluidos los dos ejemplos; añadida nota editorial sobre el caso \(a=b\) en el segundo;
+\item
+  cotejadas las fronteras y la numeración general de C03: 60 prácticas locales, 225 entradas de «Ejercicios» (1--220, 222--226), 40 ecuaciones y 25 problemas; total estructural provisional \textbf{350};
+\item
+  constatado el salto impreso de 220 a 222: no se reconstruyó un 221;
+\item
+  creadas las notas de §§23--25, §§26--29, §30 y el inventario estructural; la transcripción individual de las 290 entradas generales, ecuaciones y problemas, sus IDs, soluciones y verificaciones siguen pendientes;
+\item
+  C03 permanece \textbf{EN CURSO}; el ledger no recibe filas ni se incrementa el total verificado: \textbf{214} (C01 83/83; C02 131/131);
+\item
+  no se generó ni compiló LaTeX;
+\item
+  siguiente blanco: transcribir y cotejar la serie general de ejercicios desde p.~63, antes de asignar IDs.
+\end{itemize}
+
+\subsection*{2026-09-23 --- C03 serie general impresa 1--16}
+
+\begin{itemize}
+\tightlist
+\item
+  transcritos y cotejados directamente contra la p.~impresa 63 los primeros 16 números de la serie general «Ejercicios»;
+\item
+  controladas las fracciones 1/2, 1/3, 3/5 y 5/6, las comas decimales, los signos negativos y los ocho cuadrados incluidos en el impreso 16;
+\item
+  creado \nolinkurl{02_Ejercicios/C03_Ejercicios_generales_001_016.md}; actualizados inventario estructural, mapa, máster e índice;
+\item
+  avance de la serie general: \textbf{16/225 entradas fijadas}; quedan \textbf{209} de esa serie, \textbf{40} ecuaciones y \textbf{25} problemas, en total \textbf{274} entradas individuales por fijar;
+\item
+  no se asignaron IDs ni se añadieron soluciones al ledger; total del proyecto resuelto y verificado: \textbf{214};
+\item
+  siguiente blanco: impresos 17--33 de la p.~64, con cotejo reforzado de exponentes.
+\end{itemize}
+
+\subsection*{2026-09-26 --- C03 soluciones de trabajo para impresos generales 1--16}
+
+\begin{itemize}
+\tightlist
+\item
+  desarrollados los 16 números impresos fijados en p.~63, incluidos los ocho cuadrados del número 16;
+\item
+  comprobados los resultados mediante segundo cálculo aritmético, fracciones exactas y reagrupación de factores; la hoja de cálculo independiente coincidió en todos los resultados;
+\item
+  creada \nolinkurl{02_Ejercicios/C03_Soluciones_generales_001_016_trabajo.md} como capa de solución nueva;
+\item
+  la nota conserva estado de trabajo: todavía no se asignaron IDs ni se incorporaron filas al ledger; C03 permanece abierto y el total \textbf{cerrado provisionalmente} sigue en \textbf{214};
+\item
+  siguiente blanco: fijación visual y segundo cotejo de los impresos 17--33.
+\end{itemize}
+
+\subsection*{2026-09-26 --- C03 impresos generales 68--152}
+
+\begin{itemize}
+\tightlist
+\item
+  cotejados visualmente con el facsímil los impresos 68--112 de p.~65 y 113--152 de p.~66; transcritos en dos notas nuevas de fuente;
+\item
+  el banco general alcanza \textbf{101/225 enunciados fijados en bloques no contiguos}; faltan 124 de esa serie, 40 ecuaciones y 25 problemas;
+\item
+  los impresos 17--67 y 153--226 siguen pendientes de cotejo y de fijación; las 60 prácticas locales tienen inventario estructural, sin IDs;
+\item
+  no se computa ninguna solución de C03 como cerrada provisionalmente mientras falten IDs y verificaciones individualizadas; el total cerrado del proyecto sigue siendo \textbf{214}.
+\end{itemize}
+
+\subsection*{2026-09-26 --- C03 pp.~impresas 67--74}
+
+\begin{itemize}
+\tightlist
+\item
+  cotejados y transcritos los impresos generales 153--220 y 222--226; documentado el salto 220→222 sin inventar 221;
+\item
+  transcritas las 40 ecuaciones de pp.~70--71 y los 25 problemas de pp.~71--74, preservando moneda y redacción históricas;
+\item
+  fijación individual: 174/225 entradas generales en bloques no contiguos, 40/40 ecuaciones, 25/25 problemas; quedan los impresos 17--67 de p.~64;
+\item
+  las soluciones nuevas, IDs y verificaciones individuales siguen pendientes; C03 no está cerrado, y el total cerrado del proyecto permanece en 214.
+\end{itemize}
+
+\subsection*{2026-09-26 --- C03 impresos generales 50--55 y 62--67}
+
+\begin{itemize}
+\tightlist
+\item
+  segundo cotejo visual con ampliación de p.~64; doce enunciados fijados dentro de la nota 50--67, que conserva 56--61 como provisionales;
+\item
+  desarrolladas y verificadas por distributividad o cálculo directo las doce entradas impresas, con tres productos cada una en 63 y 64; soluciones nuevas en nota separada;
+\item
+  el banco general fijado alcanza \textbf{186/225}; quedan 39 impresos generales por fijar (17--49, 56--61);
+\item
+  no se asignaron IDs a C03 ni se computaron estas soluciones como cierre editorial; el total cerrado del proyecto permanece en \textbf{214}.
+\end{itemize}
+
+\subsection*{2026-09-26 --- Segundo cotejo de los pendientes de p.~64}
+
+\begin{itemize}
+\tightlist
+\item
+  examinados los 39 impresos generales aún abiertos mediante el facsímil ampliado; 29 lecturas quedan fijadas en \nolinkurl{02_Ejercicios/C03_Cotejo_p64_17_49_56_61} y diez permanecen inciertas: 17--21, 32--33, 43 y 58--59;
+\item
+  los impresos 56, 57, 60 y 61 de la nota provisional quedaron fijados; 58--59 conservan advertencia explícita y no son base de solución;
+\item
+  banco general: \textbf{215/225 enunciados fijados}; C03 sigue sin IDs ni soluciones cerradas; total cerrado del proyecto: \textbf{214};
+\item
+  siguiente blanco: testimonio independiente de la misma edición o mejor imagen para los diez signos pendientes; después asignar IDs estables y resolver/verificar.
+\end{itemize}
+
+\subsection*{2026-09-26 --- Búsqueda externa y soluciones de trabajo 22--31}
+
+\begin{itemize}
+\tightlist
+\item
+  buscadas digitalizaciones externas y fichas de otras impresiones; no se localizó una imagen accesible de p.~64 que resuelva los diez exponentes abiertos. Detalles y enlaces registrados en \nolinkurl{02_Ejercicios/C03_Cotejo_p64_17_49_56_61};
+\item
+  desarrollados por la ley de potencias y verificados individualmente los impresos generales 22--31; se creó \nolinkurl{02_Ejercicios/C03_Soluciones_generales_022_031_trabajo};
+\item
+  permanecen 215/225 enunciados generales fijados y diez abiertos. Sin IDs ni cierres nuevos: total del proyecto 214;
+\item
+  siguiente blanco de contenido: resolver los impresos fijados 34--42, manteniendo separados los diez testimonios dudosos.
+\end{itemize}
