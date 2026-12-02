@@ -5,3 +5,5 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+/edicion-manual.pdf
+/edicion-manual-respaldo.tex
