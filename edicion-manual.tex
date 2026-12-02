@@ -1,0 +1,19 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+
+\documentclass[12pt,letterpaper,oneside]{book}
+\input{configuracion}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+\input{preliminares/prefacio}
+\tableofcontents
+
+\mainmatter
+\renewcommand{\thechapter}{\Roman{chapter}}
+
+\input{capitulos/01-introduccion}
+
+\end{document}
