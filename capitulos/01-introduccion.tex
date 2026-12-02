@@ -1,7 +1,1028 @@
 % !TeX root = ../edicion-manual.tex
+% !TeX encoding = UTF-8
+%
+% Fuente: «Álgebra Proschle (1).pdf», páginas 9–12 del PDF.
+% Páginas impresas: [13], 14, 15 y comienzo de 16.
+% Se unen las palabras divididas al final de línea o página.
 
+% PRO-ALG97-S0008 — página impresa [13].
 \chapter{Introducción}
+
+\begin{center}
+	{\large\bfseries Primera parte\par}
+	\smallskip
+	Correspondiente al cuarto año de Humanidades.
+\end{center}
+\section*{1. Cantidades literales}
+\addcontentsline{toc}{section}{1. Cantidades literales}
+
+La distancia entre dos lugares, el peso de un objeto, la
+superficie de un patio, etc., son \emph{cantidades}, porque
+se pueden medir. Para medir una cantidad es preciso compararla
+con otra de la misma especie, llamada \emph{unidad de medida}.
+La comparación consiste en averiguar cuántas veces está
+contenida la unidad en la cantidad, y el resultado se expresa
+por un \emph{número} que tiene la misma denominación de la
+unidad. Así, si un objeto pesa 35 kilogramos, significa que
+el kilogramo (la unidad) se repite 35 veces para completar el
+peso del objeto.
+
+La aritmética estudia los números y las combinaciones a que
+dan lugar las operaciones fundamentales.
+
+% PRO-ALG97-S0009 — la página impresa 14 comienza en
+% «rencian», segunda mitad de «diferencian».
+Entre las cuestiones del cálculo aritmético se presentan
+grupos de problemas que sólo se diferencian en los valores
+numéricos de los datos. Tales problemas se resuelven con el
+mismo razonamiento.
+
+\textbf{Ejemplo 1.}---\textit{18 kg de una mercadería valen
+	Eº~72. ¿Cuánto valen 30 kg de esta mercadería?}
+
+\emph{Razonamiento:} Si 18 kg valen Eº~72, uno valdrá la 18 ava
+parte de Eº~72 \(\left(\dfrac{\text{Eº}\,72}{18}\right)\),
+y 30 kg valdrán 30 veces este valor, es decir,
+\[
+\frac{\text{Eº}\,72 \cdot 30}{18}
+= \text{Eº}\,120.
+\]
+
+Todos los problemas análogos a éste se resuelven haciendo el
+mismo razonamiento, con diferencia sólo de los valores de
+los datos.
+
+Para formar un problema que comprenda todos los de la misma
+clase, designamos el número de unidades y sus valores por
+letras. El enunciado será entonces el siguiente:
+
+\textit{El valor de \(m\) kilogramos de una mercadería es
+	\(p\) escudos. ¿Cuánto valen \(n\) kilogramos de esta
+	mercadería?}
+
+\emph{Razonamiento:} Si \(m\) kilogramos valen \(p\) escudos,
+uno valdrá la \(m\) ava parte, lo que se escribe
+\(\dfrac{p}{m}\) y \(n\) kilogramos valdrán \(n\) veces
+este valor, es decir, \(\dfrac{p}{m} \cdot n\).
+
+Este resultado remplaza el razonamiento que en aritmética se
+hace en cada problema de esta categoría. Si designamos por
+\(x\) el valor pedido,
+% PRO-ALG97-S0010 — comienza la página impresa 15.
+la solución del problema general se expresa por la
+\emph{fórmula}:
+\[
+x = \frac{p}{m} \cdot n.
+\]
+
+Para los casos particulares basta sustituir en esta
+fórmula las letras por sus valores numéricos y ejecutar en
+seguida las operaciones.
+
+\textbf{Ejemplo 2.}---\textit{Calcular el interés de
+	Eº~2\,160 en 4 años al 5\%.}
+
+Para mayor facilidad se disponen los datos como sigue:
+\[
+\begin{array}{r@{\;\cdots\;}l@{\;\cdots\;}l}
+	\text{Eº}\,100 & 1\ \text{año} & \text{Eº}\,5 \\
+	2\,160        & 4\ \text{»}   & ?
+\end{array}
+\]
+
+Haciendo el razonamiento conocido en aritmética, el interés
+pedido es:
+\[
+\frac{5 \cdot 2\,160 \cdot 4}{100}
+= \text{Eº}\,432.
+\]
+
+Si designamos por \(c\) el capital, por \(n\) el número de
+años y por \(t\) el tanto por ciento, el problema se enuncia:
+
+\textit{Calcular el interés de \(c\) escudos en \(n\) años
+	al \(t\)\%.}
+
+Disposición de los datos:
+\[
+\begin{array}{r@{\;\cdots\;}l@{\;\cdots\;}l}
+	\text{Eº}\,100 & 1\ \text{año} & \text{Eº}\,t \\
+	c             & n\ \text{»}   & x\ \text{(interés)}.
+\end{array}
+\]
+
+\emph{Razonamiento:} Si Eº~100 producen \(t\) escudos en un
+año, uno producirá la 100 ava parte, lo que se escribe
+\(\dfrac{t}{100}\), y \(c\) escudos producirán \(c\) veces
+el interés de un escudo, y en \(n\) años producirán \(n\)
+veces este interés, es decir,
+\[
+x = \frac{t \cdot c \cdot n}{100}.
+\]
+
+% PRO-ALG97-S0011 — comienzo de la página impresa 16.
+Como en el ejemplo 1), la solución aritmética responde
+exclusivamente a la pregunta del caso particular
+contemplado en el problema, mientras que la solución
+general tiene aplicación para todas las cuestiones de la
+misma naturaleza; es una \emph{solución algebraica}. El
+resultado del cálculo expresa, en forma sencilla y
+precisa la \emph{regla} o la \emph{fórmula} aplicable en la
+resolución de problemas que pertenezcan al mismo tipo.
+
+De la designación de los datos de un problema general por
+letras, deriva el nombre de \emph{cantidades literales},
+en contraposición a \emph{cantidades numéricas}, que se
+representan por la combinación de las cifras usadas en
+aritmética.
+
+% El siguiente bloque comienza en «Notación algebraica»,
+% en esta misma página impresa 16.
+
+% PRO-ALG97-S0011 — continuación de la página impresa 16.
+
+\subsection*{Notación algebraica}
+
+El álgebra, a objeto de simplificar los resultados de las
+cuestiones relativas a los números, de enunciar con brevedad
+las reglas y de generalizar los problemas y las soluciones,
+representa las cantidades por las letras del alfabeto, como
+signos más universales. En esta notación se usan las letras
+aisladamente y en combinación con cifras.
+
+Las cantidades conocidas de un problema, o sea, los
+\emph{datos}, se representan por las primeras letras del
+alfabeto y las desconocidas, o sea, las \emph{incógnitas},
+se representan por las últimas letras.
+
+Las operaciones se indican con los mismos signos usados
+en aritmética.
+
+Sean \(a\) y \(b\) dos cantidades.
+
+La \emph{suma} de estas cantidades es \(a+b\).
+
+Como las letras \(a\) y \(b\) no tienen un valor determinado,
+la colocación del signo \(+\) (más) entre ellas, indica el
+procedimiento para sumarlas y el resultado.
+
+% PRO-ALG97-S0012 — página impresa 17.
+
+La \emph{diferencia} entre \(a\) y \(b\) es \(a-b\).
+Para indicar la diferencia entre dos cantidades basta
+colocar el signo \(-\) (menos) entre ellas.
+
+% Cotejo pendiente: el primer factor de la escritura con punto
+% está deteriorado en el escaneo. Se lee provisionalmente «a».
+El \emph{producto} entre \(a\) y \(b\) es \(a\cdot b\),
+o simplemente \(ab\). El punto (multiplicado por) para
+indicar el producto se usa sólo cuando los factores son
+numéricos, por ejemplo, \(6\cdot 3\).
+
+El \emph{cuociente} entre \(a\) y \(b\) es \(a:b\) y
+también \(\dfrac{a}{b}\).
+
+El producto de factores iguales \(4\cdot 4\cdot 4\) se
+escribe abreviadamente \(4^3\) y se lee \emph{4 elevado a 3}
+ó \emph{4 al cubo}. El factor que se repite se llama
+\emph{base}, el número que indica las veces que la base se
+repite, se llama \emph{exponente} y el resultado se llama
+\emph{potencia}. En \(a^4\) la base es \(a\) y \(4\) el
+exponente.
+
+Además, se usan los siguientes signos para indicar relación
+entre las cantidades: \(=\), \(>\), \(<\).
+
+El signo \(=\) (igual a) sirve para expresar la relación
+de \emph{igualdad} entre dos cantidades:
+\[
+x = a+b
+\]
+significa \(x\) es igual a la suma de \(a\) con \(b\).
+Las dos cantidades relacionadas con el signo \(=\) son los
+\emph{miembros} de la igualdad. Toda la expresión que está
+a la izquierda del signo igual es el \emph{primer miembro}
+y la que está a la derecha es el \emph{segundo miembro}.
+
+El signo \(>\) (mayor que) sirve para indicar que la cantidad
+de la izquierda del signo es mayor que la de la derecha:
+\[
+a>b
+\]
+significa que \(a\) es mayor que \(b\).
+
+% PRO-ALG97-S0013 — comienzo de la página impresa 18.
+
+El signo \(<\) (menor que) sirve para indicar que la primera
+cantidad es menor que la segunda:
+\[
+b<a
+\]
+significa que \(b\) es menor que \(a\).
+
+Las expresiones relacionadas por los signos \(>\) y \(<\)
+forman una \emph{desigualdad}. Las dos partes de una
+desigualdad se llaman \emph{miembros} de la desigualdad.
+La cantidad mayor está colocada siempre al lado de la
+abertura del signo.
+
+% A continuación comienzan los ejercicios de la página impresa 18.
+
+% PRO-ALG97-S0013 — página impresa 18, después de la exposición.
+
+\subsection*{Ejercicios}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
 	
-	% Escribir aquí la edición manual.
-	% Registrar la página original y los identificadores PRO-ALG97
-	% en comentarios, conforme se incorpore el contenido.
+	% PRO-ALG97-C01-EJ-001
+	\item ¿Cómo se forma el número entero que sigue de 7?
+	¿Cómo se obtiene el anterior?
+	
+	¿Cuál es el número que sigue de \(a\) en el sistema de
+	números enteros? ¿Cuál es el anterior?
+	
+	% PRO-ALG97-C01-EJ-002
+	\item Nombrar y escribir los números enteros que siguen
+	de 15, de \(z\), de \(4z\) y los que preceden a los mismos
+	números.
+	
+	% PRO-ALG97-C01-EJ-003
+	\item ¿Qué número tiene dos unidades, \(n\) unidades más
+	que \(a\)? ¿Qué números tienen dos unidades, \(n\) unidades
+	menos que \(a\)?
+	
+	% PRO-ALG97-C01-EJ-004
+	\item Expresar y escribir la suma y la diferencia de \(b\)
+	y 1, de \(c\) y \(d\), \(x\) e \(y\).
+	
+	% PRO-ALG97-C01-EJ-005
+	\item ¿Cuántas unidades más tiene 15 que 8?
+	Si \(p\) es mayor que \(m\), ¿cuántas unidades más tiene
+	\(p\) que \(m\)?
+	
+	% PRO-ALG97-C01-EJ-006
+	\item ¿Cuántas unidades más tiene \(a\) que \(a-b\)?
+	¿Cuántas unidades menos tiene \(a\) que \(a+b\)?
+	
+	% PRO-ALG97-C01-EJ-007
+	\item Un objeto comprado en Eº~12 se vendió con Eº~8
+	de ganancia. ¿En cuánto se vendió?
+	
+	Un objeto comprado en \(m\) escudos se vendió con \(n\)
+	escudos de ganancia. ¿En cuánto se vendió?
+	
+	% PRO-ALG97-C01-EJ-008
+	\item Un objeto comprado en Eº~15 se vendió en Eº~19.
+	¿Cuál es la ganancia?
+	
+	% PRO-ALG97-S0014 — comienza la página impresa 19.
+	Un objeto comprado en \(c\) escudos se vendió en \(v\)
+	escudos. Si la venta es mayor que la compra, ¿cuál es la
+	ganancia? Si el objeto se hubiera vendido con pérdida,
+	¿cuánto se habría perdido?
+	
+	% PRO-ALG97-C01-EJ-009
+	\item Un objeto se vendió en \(p\) escudos, ganando Eº~9.
+	¿Cuánto había costado?
+	
+	% PRO-ALG97-C01-EJ-010
+	\item La suma de dos números es \(s\) y uno de los
+	sumandos es \(a\). ¿Cuál es el otro sumando?
+	
+	% PRO-ALG97-C01-EJ-011
+	\item Un comerciante vende en un día \(x\) metros de
+	género, en el día siguiente vende 46 metros y en el
+	tercer día 32 metros. ¿Cuántos metros vende en los tres
+	días?
+	
+	% PRO-ALG97-C01-EJ-012
+	\item Si la edad actual de una persona es \(n\) años,
+	¿qué edad tenía 8 años antes? ¿qué edad tendrá 4 años
+	después?
+	
+	% PRO-ALG97-C01-EJ-013
+	\item ¿Cuál es el doble de \(x\), el triple de \(y\),
+	el cuádruplo de \(z\)?
+	
+	% PRO-ALG97-C01-EJ-014
+	\item Si un número cualquiera es \(n\), ¿cómo se expresa
+	un número par? Partiendo de la designación de un número
+	par, ¿cómo se expresa un número impar?
+	
+	% PRO-ALG97-C01-EJ-015
+	\item ¿Cuántos centésimos hay en \(x\) escudos?
+	
+	% PRO-ALG97-C01-EJ-016
+	\item Indicar el producto entre 3 y \(a\), entre
+	\(\frac{2}{3}\) y \(a\), entre \(p\) y \(m\), entre
+	\(x\) e \(y\).
+	
+	% PRO-ALG97-C01-EJ-017
+	\item Si un metro de género vale Eº~\(c\), ¿cuánto valen
+	5 metros, \(n\) metros?
+	
+	% PRO-ALG97-C01-EJ-018
+	\item ¿Cuántos tercios hay en \(x\) enteros? ¿Cuántos
+	cuartos hay en \(y\) enteros?
+	
+	% PRO-ALG97-C01-EJ-019
+	\item Si \(n\) hombres hacen un trabajo en 19 días,
+	¿en cuántos días hará el trabajo un hombre?
+	
+	% PRO-ALG97-C01-EJ-020
+	\item ¿Cuál es la cuarta parte de \(a\)?
+	¿Cuál es la \(n\) ava parte de \(a\)?
+	
+	% PRO-ALG97-C01-EJ-021
+	\item Si \(f\) metros de género valen Eº~\(p\), ¿cuánto
+	vale un metro?
+	
+	% PRO-ALG97-S0015 — comienza la página impresa 20.
+	
+	% PRO-ALG97-C01-EJ-022
+	\item El producto de dos números es \(c\) y uno de los
+	factores es \(a\). ¿Cuál es el otro factor?
+	
+	% PRO-ALG97-C01-EJ-023
+	\item ¿Cuántas veces \(y\) es \(x\)?
+	
+	% PRO-ALG97-C01-EJ-024
+	\item Calcular el interés de \(c\) escudos al \(t\)\%
+	en \(n\) meses.
+	
+\end{enumerate}
+
+% Sigue «3. Expresiones algebraicas; paréntesis»,
+% en la misma página impresa 20.
+
+% PRO-ALG97-S0015 — continuación de la página impresa 20.
+
+\section*{3. Expresiones algebraicas; paréntesis}
+\addcontentsline{toc}{section}{3. Expresiones algebraicas; paréntesis}
+
+\emph{Expresión algebraica} es el conjunto de cantidades
+numéricas y literales relacionadas entre sí por los signos
+de las operaciones aritméticas.
+
+Las partes de una expresión algebraica separadas por los
+signos \(+\) (más) o \(-\) (menos) se llaman \emph{términos}
+de la expresión. \emph{Término es entonces una cantidad
+	aislada o separada de otras por el signo \(+\) o \(-\).}
+
+En un término hay que distinguir los siguientes elementos:
+
+\begin{enumerate}[label=\arabic*.º]
+	\item \emph{El factor literal}, que es la letra con su
+	exponente. En el término \(6a^3\) el factor literal es
+	\(a^3\).
+	
+	\item \emph{El coeficiente}, que es el factor numérico,
+	indica las veces que el factor literal se repite como
+	sumando. En el término \(6a^3\) el coeficiente es 6.
+	El coeficiente puede ser también una letra. En el
+	término \(mx\) el coeficiente es \(m\). El coeficiente 1
+	no se escribe ni se lee. En el término \(a\) el
+	coeficiente es 1.
+	
+	\item \emph{El signo}, que precede al término, que puede
+	ser \(+\) o \(-\).
+\end{enumerate}
+
+El nombre particular de una expresión algebraica depende
+del número de términos que tenga.
+
+\emph{Monomio} es la expresión algebraica de un solo término.
+\(7a\), \(\dfrac{a+b}{n}\) son monomios.
+
+% PRO-ALG97-S0016 — página impresa 21.
+
+\emph{Binomio} es la expresión algebraica de dos términos.
+Un binomio puede ser la suma o la diferencia de dos términos.
+\(3a+b\), \(x-2y\) son binomios.
+
+\emph{Polinomio} es la expresión algebraica de dos o más
+términos. Un polinomio de tres términos se llama
+\emph{trinomio}.
+
+\emph{Ordenar un polinomio} es disponer sus términos de modo
+que los exponentes de la misma letra, llamada
+\emph{ordenatriz}, aumenten o disminuyan sucesivamente.
+
+El polinomio \(5x^4-7x^3y+x^2y^2-3xy^3+y^4\) está
+ordenado según las \emph{potencias descendentes} de \(x\)
+y según las \emph{potencias ascendentes} de \(y\).
+
+Si en una expresión algebraica se sustituyen las letras por
+valores numéricos y se ejecutan las operaciones indicadas,
+el resultado es el \emph{valor numérico} de la expresión.
+
+A fin de fijar el orden en que se ejecutan las operaciones,
+al valorar una expresión algebraica, analicemos los
+ejemplos siguientes:
+\[
+\begin{aligned}
+	&\text{1)}\quad a+bc\\
+	&\text{2)}\quad a-b\mathbin{:}c
+\end{aligned}
+\]
+y para el cálculo demos a las letras los valores
+siguientes: \(a=18\), \(b=10\), \(c=2\).
+
+Sustituyendo, los ejemplos serán:
+\[
+\begin{aligned}
+	&\text{1)}\quad 18+10\cdot 2.\\
+	&\text{2)}\quad 18-10\mathbin{:}2.
+\end{aligned}
+\]
+
+Si no existiera un convenio sobre preferencia de las
+operaciones, se vacilaría entre los dos cálculos siguientes:
+
+\begin{enumerate}[label=\arabic*.º]
+	\item Multiplicar \(10\cdot 2\) y agregar 18 al producto,
+	lo que da:
+	\[
+	18+20=38.
+	\]
+	
+	% PRO-ALG97-S0017 — comienza la página impresa 22.
+	\item Sumar 18 con 10 y multiplicar la suma por 2, lo que da:
+	% El punto de multiplicación no se distingue en el escaneo.
+	% Se repone por el contexto inmediato.
+	\[
+	28\cdot 2=56.
+	\]
+\end{enumerate}
+
+En el segundo ejemplo se tendría, ejecutando primero la
+división:
+\[
+18-5=13.
+\]
+
+Restando primero 10 de 18 y dividiendo la diferencia por 2,
+se tendrá:
+\[
+8\mathbin{:}2=4.
+\]
+
+Pero se establece el convenio de adoptar el primer cálculo;
+de manera que para preferir el segundo cálculo es necesario
+\emph{encerrar entre paréntesis} la suma en el primer
+ejemplo y la diferencia en el segundo. Las expresiones
+se escriben entonces de este modo:
+\[
+\begin{aligned}
+	&\text{1)}\quad (a+b)c.\\
+	&\text{2)}\quad (a-b)\mathbin{:}c.
+\end{aligned}
+\]
+
+La expresión entre paréntesis significa, según esto, que
+se debe considerar como una sola cantidad y, al valorar la
+expresión, calcular primero el valor de tal cantidad.
+
+De aquí resulta la siguiente:
+
+\textbf{Regla.}---\emph{Para calcular el valor numérico de
+	una expresión algebraica sin paréntesis, se efectúan primero
+	las multiplicaciones y divisiones y en seguida las
+	adiciones y sustracciones.}
+
+\emph{Si hay paréntesis, se principia por calcular la
+	expresión entre paréntesis y en seguida como lo indica la
+	primera parte de esta regla.}
+
+% PRO-ALG97-S0018 — página impresa 23.
+
+A veces en la división, el paréntesis es remplazado por la
+raya de fracción, por ejemplo
+\[
+(a+b)\mathbin{:}(c-d)
+\]
+lo que se puede escribir:
+\[
+\frac{a+b}{c-d}.
+\]
+
+En casos más complicados se emplean paréntesis múltiples.
+
+Se trata, por ejemplo, del siguiente problema:
+
+\emph{Dividir cierta suma de dinero en \(n\) partes iguales,
+	de modo que cada una de ellas sea igual a una cantidad de
+	\(a\) escudos aumentada en sus intereses anuales al \(t\)\%,
+	más \(b\) escudos. ¿Cuál es la suma de dinero?}
+
+Se calcula primero el valor de una parte.
+
+Un peso gana en un año \(\dfrac{t}{100}\) y se convierte,
+con sus intereses, en \(1+\dfrac{t}{100}\).
+
+Los \(a\) escudos se convertirán en \(a\) veces esta
+cantidad, es decir, en
+\[
+\left(1+\frac{t}{100}\right)\cdot a.
+\]
+
+Agregando los \(b\) escudos, se tiene que cada parte vale:
+\[
+\left(1+\frac{t}{100}\right)\cdot a+b.
+\]
+
+% PRO-ALG97-S0019 — comienzo de la página impresa 24.
+
+Las \(n\) partes valdrán \(n\) veces este valor, es decir:
+\[
+\left[a\left(1+\frac{t}{100}\right)+b\right]n.
+\]
+
+Para valorar esta expresión, designemos por \(x\) la suma
+dividida y hagamos
+\[
+n=3,\quad a=80,\quad t=5,\quad b=60.
+\]
+
+Sustituyendo y calculando resulta sucesivamente:
+\[
+\begin{aligned}
+	x &= [80(1+0{,}05)+60]\,3\\
+	&= [80\cdot 1{,}05+60]\,3\\
+	&= [84+60]\,3\\
+	&= 144\cdot 3=432.
+\end{aligned}
+\]
+
+% Sigue el segundo grupo de ejercicios, en la página impresa 24.
+
+% PRO-ALG97-S0019 — continuación de la página impresa 24.
+
+\subsection*{Ejercicios}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+	
+	% PRO-ALG97-C01-EJ-025
+	\item Mencionar los elementos de los términos
+	\(15a\), \(-16x^2\), \(+\frac{3}{4}y\), \(-pz\).
+	
+	% PRO-ALG97-C01-EJ-026
+	\item ¿Qué expresiones son: \(a\), \(14x\),
+	\(\dfrac{3x-7}{2}\), \(5(p+q)\), \(9a-7\),
+	\(4m-5n+30\)?
+	
+	% PRO-ALG97-C01-EJ-027
+	\item ¿Qué expresiones son las siguientes y qué nombre
+	tienen como resultado de operación:
+	\(23x\), \(20a-c\), \(2p+5\), \(9(8x+1)\),
+	\(\dfrac{3x+z}{5}\)?
+	
+	% PRO-ALG97-C01-EJ-028
+	\item Escribir polinomios: a) de dos términos;
+	b) de tres términos; c) de cuatro términos.
+	
+	% PRO-ALG97-C01-EJ-029
+	\item Ordenar los polinomios siguientes:
+	\begin{enumerate}[label=\alph*)]
+		\item \(3x^2-6x+5x^3+x^4-1\);
+		\item \(7-y^3+y+5y^5+9y^4-3y^2\);
+		\item \(z^2-8z+5z^4-3+2z^3\);
+		\item \(16a^2b^2-9a^3b+4ab^3+7a^4+b^4\).
+	\end{enumerate}
+	
+	% PRO-ALG97-S0020 — comienza la página impresa 25.
+	
+	% PRO-ALG97-C01-EJ-030
+	\item Escribir algebraicamente:
+	\begin{enumerate}[label=\alph*)]
+		\item 7 veces la suma de \(3a\) y \(4b\);
+		\item 8 veces la diferencia entre \(x\) e \(y\);
+		\item la cuarta parte de \(c+d\);
+		\item el producto de \(x+4\) por \(x-5\):
+		\item un número \(x\) aumentado en 4 se multiplica
+		por 3, se resta 5 del producto y la diferencia se
+		multiplica por 2.
+	\end{enumerate}
+	
+	% PRO-ALG97-C01-EJ-031
+	\item Expresar algebraicamente, según el sistema décuplo,
+	un número: a) de las cifras \(x\), \(y\); b) de las
+	cifras \(x\), \(y\), \(z\). Expresar los números
+	invertidos.
+	
+	% PRO-ALG97-C01-EJ-032
+	\item Calcular:
+	\begin{enumerate}[label=\alph*)]
+		\item \(18-3\cdot 2+4\);
+		\item \(18-(3\cdot 2+4)\);
+		\item \((18-3)\cdot 2+4\);
+		\item \(18-3(2+4)\);
+		\item \((18-3)\cdot(2+4)\);
+		\item \((18-3\cdot 2)+4\);
+		\item \(20-10\mathbin{:}2+8\);
+		\item \(20-10\mathbin{:}(2+8)\);
+		\item \(36-4\cdot 3+6\mathbin{:}3\);
+		\item \((36-4)\cdot 3+6\mathbin{:}3\).
+	\end{enumerate}
+	
+\end{enumerate}
+
+Calcular el valor numérico de las siguientes expresiones:
+
+\begin{enumerate}[label=\textbf{\arabic*.},start=9]
+	
+	% PRO-ALG97-C01-EJ-033
+	\item
+	\[
+	\left.
+	\begin{aligned}
+		&a+bc-d\\
+		&(a+b)c-d\\
+		&(a+b)(c-d)\\
+		&a+b(c-d)
+	\end{aligned}
+	\right\}
+	\qquad \text{si}\quad
+	\begin{aligned}
+		a&=15\\
+		b&=10\\
+		c&=20\\
+		d&=16.
+	\end{aligned}
+	\]
+	
+	% PRO-ALG97-C01-EJ-034
+	\item \(6a+5b-4c\), si \(a=5\), \(b=4\), \(c=11\).
+	
+	% PRO-ALG97-C01-EJ-035
+	\item \(a^2+2ab+b^2\), si \(a=8\), \(b=7\).
+	
+	% PRO-ALG97-C01-EJ-036
+	\item \(a^2-2ab+b^2\), si \(a=15\), \(b=5\).
+	
+	% PRO-ALG97-C01-EJ-037
+	\item \(a^2+b^2+c^2-2ab+2ac-2bc\), si \(a=5\),
+	\(b=2\), \(c=3\).
+	
+	% PRO-ALG97-C01-EJ-038
+	\item \((a+b)(a-b)-(a^2-b^2)\), si \(a=10\), \(b=5\).
+	
+	% PRO-ALG97-C01-EJ-039
+	% Las cifras pequeñas se contrastaron con la transcripción previa.
+	\item \((3a+4b)(4b-3a)-36a^2b\), si \(a=\frac{1}{3}\),
+	\(b=\frac{1}{4}\).
+	
+	% PRO-ALG97-C01-EJ-040
+    % P. 25: a^5 en el último numerador. Lectura probable tras cotejar la foto y el ejemplar.
+	\item \(\dfrac{5a^2b^3}{2}-\dfrac{4a^4b^3}{9}
+	+\dfrac{a^5}{8}\), si \(a=2\), \(b=3\).
+	
+	% PRO-ALG97-C01-EJ-041
+	\item \(a(b+c)+b(a+c)+c(a+b)\), si \(a=2\), \(b=3\),
+	\(c=4\).
+	
+	% PRO-ALG97-S0021 — comienzo de la página impresa 26.
+	
+	% PRO-ALG97-C01-EJ-042
+	\item \(\dfrac{a^2-b^2}{a^2+ab+b^2}
+	+\dfrac{2a+5b}{2b-c}
+	+\dfrac{a^2-c^2}{a+2b+c}\), si \(a=5\), \(b=3\), \(c=1\).
+	
+\end{enumerate}
+
+% Sigue «4. Números relativos», en la página impresa 26.
+
+% PRO-ALG97-S0021 — continuación de la página impresa 26.
+
+\section*{4. Números relativos}
+\addcontentsline{toc}{section}{4. Números relativos}
+
+Se trata de medir una longitud de 4 cm sobre una recta
+indefinida, a partir de un punto \(O\) de ella (fig.~1).
+
+\input{figuras/manual-figura-01}
+
+Esta longitud puede ser medida en dos sentidos opuestos a
+partir del punto \(O\); en un sentido se determina el punto
+\(A\) y en el sentido opuesto el punto \(B\). Es evidente
+que para determinar la posición de un punto sobre una recta
+indefinida no basta conocer su distancia al punto elegido
+como origen, sino, además, el sentido en que se ha de
+aplicar la longitud. Para distinguir un sentido del otro
+convenimos en llamar \emph{sentido positivo} al que se dirige
+de izquierda a derecha, a partir del origen y
+\emph{sentido negativo} al opuesto. El sentido positivo se
+indica en las notaciones con el signo \(+\) y el sentido
+negativo con el signo \(-\).
+
+El valor algebraico del segmento \(OA\) es \(+4\)~cm y el
+del segmento \(OB\) es \(-4\)~cm.
+
+El símbolo formado por un número ordinario y su signo se
+llama \emph{número relativo}, que es \emph{positivo} cuando
+está precedido del signo \(+\) y \emph{negativo} cuando está
+precedido del signo \(-\).
+
+% PRO-ALG97-S0022 — página impresa 27.
+
+Los números relativos simplifican la expresión del lenguaje
+y abrevian la notación. Así, en vez de decir que el punto \(A\)
+está a una distancia de 4 cm a la derecha del punto \(O\), se
+dice que dista \(+4\)~cm de \(O\), y en lugar de decir que el
+punto \(B\) está a una distancia de 4 cm a la izquierda del
+punto \(O\), se dice que dista \(-4\)~cm de \(O\).
+
+En un número relativo hay que distinguir \emph{el valor
+	absoluto}, que es el número de unidades que lo componen,
+y el \emph{signo}. El valor absoluto de \(+4\) es 4 y el de
+\(-4\) es también 4. El signo de un número relativo no
+indica operación, sino que debe considerarse como parte
+integrante de un número relativo.
+
+Los números relativos se pueden representar gráficamente
+sobre una recta indefinida, llamada \emph{eje}, en la cual
+el punto de origen corresponde a cero (fig.~2).
+
+\input{figuras/manual-figura-02}
+
+Para determinar los puntos, supongamos que se ha elegido
+el centímetro como unidad de longitud y el punto \(A\) como
+origen. A cada punto del gráfico corresponde un número
+relativo, que se llama la \emph{abscisa} del punto. El valor
+absoluto de la abscisa de un punto cualquiera del eje es el
+% PRO-ALG97-S0023 — comienza la página impresa 28.
+número (entero o fraccionario) que expresa la distancia del
+origen al punto y el signo corresponde al sentido en que
+hay que dirigirse desde el origen al punto. El sentido
+positivo es desde el origen a la derecha y el negativo
+desde el origen a la izquierda.
+
+La abscisa del punto \(B\) es \(+3\) y la del punto \(B'\)
+es \(-3\). Las abscisas positivas están en la parte derecha
+del eje, a partir del origen y las negativas en la parte
+izquierda.
+
+Recíprocamente, a cada número relativo corresponde un
+punto determinado del eje, por ejemplo, al número \(+4\)
+corresponde el punto \(C\), que se obtiene contando 4 cm
+desde el origen a la derecha; al número \(-4\) corresponde
+el punto \(C'\), distante 4 cm a la izquierda del origen.
+
+En cuanto al número cero, hay que advertir que su
+significado es de límite entre los números positivos y
+negativos, no se le atribuye signo, o se le puede colocar
+arbitrariamente el signo \(+\) o \(-\); \(+0\) y \(-0\)
+significan lo mismo.
+
+Los números relativos de igual valor absoluto y de signos
+contrarios, como \(+4\) y \(-4\), son \emph{simétricos},
+puesto que sus puntos equidistan del origen. Dos números
+simétricos se diferencian en el duplo del valor absoluto de
+uno de ellos. La diferencia entre \(+4\) y \(-4\) es 8, que
+es efectivamente la distancia que sus puntos
+correspondientes tienen entre sí en el gráfico.
+
+\textbf{5.} En la determinación de la temperatura
+encontramos otra explicación de los números relativos.
+El eje es la escala termométrica y el origen es el punto
+cero, que corresponde a la temperatura del hielo fundente.
+Desde cero hacia arriba
+% PRO-ALG97-S0024 — comienza la página impresa 29.
+se tiene el sentido positivo y desde cero hacia abajo,
+el sentido negativo. Una temperatura de \(+15^\circ\)
+quiere decir \(15^\circ\) sobre cero y una temperatura de
+\(-3^\circ\) significa \(3^\circ\) bajo cero.
+
+Análogamente se explican los números relativos con las demás
+cantidades que se pueden valorar en dos sentidos opuestos.
+
+% Sigue el tercer grupo de ejercicios, en la página impresa 29.
+
+% PRO-ALG97-S0024 — continuación de la página impresa 29.
+
+\subsection*{Ejercicios}
+
+Con referencia al gráfico de los números relativos,
+resolver los ejercicios siguientes:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+	
+	% PRO-ALG97-C01-EJ-043
+	\item ¿Cuáles son los puntos correspondientes a \(+8\),
+	\(+15\), \(-6\), \(-10\), respecto al origen cero, si
+	la unidad de longitud es el centímetro?
+	
+	% PRO-ALG97-C01-EJ-044
+	\item Considerando como origen el punto correspondiente
+	a \(+3\), ¿a qué distancia de cero están los números
+	\(+7\), \(+20\), \(-2\), \(-8\), \(-10\)?
+	
+	% PRO-ALG97-C01-EJ-045
+	\item Si el origen es el punto correspondiente a \(-5\),
+	¿a qué distancia de cero están los números \(-4\),
+	\(-9\), \(+10\), \(+17\)?
+	
+	% PRO-ALG97-C01-EJ-046
+	\item ¿Qué camino hay que recorrer en el gráfico de
+	los números relativos en las expresiones:
+	\[
+	\text{a)}\quad -2+5-3+4;
+	\qquad
+	\text{b)}\quad 6-9+5+3-12\text{?}
+	\]
+	
+	{\small Hágase el cálculo en cualquier orden para dejar
+		establecido gráficamente que el orden de los sumandos
+		no altera la suma.\par}
+	
+	% PRO-ALG97-C01-EJ-047
+	\item ¿Qué número es igual a \(-2+4\), a \(-5+8\),
+	a \(-7-10\), a \(-2-6\)?
+	
+	% PRO-ALG97-C01-EJ-048
+	\item Comparar en su valor absoluto y relativo los
+	números \(+5\) y \(-6\), \(-3\) y \(-8\).
+	
+	% PRO-ALG97-C01-EJ-049
+	\item ¿Qué significa que una persona tenga \(-\)Eº~35?
+	que gane \(-\)Eº~40 en un negocio?
+	
+	% PRO-ALG97-S0025 — comienzo de la página impresa 30.
+	
+	% PRO-ALG97-C01-EJ-050
+	\item ¿Cómo se anota algebraicamente una ganancia de
+	Eº~245, una pérdida de Eº~120?
+	
+	% PRO-ALG97-C01-EJ-051
+	\item Si la temperatura en un instante es \(-2^\circ\),
+	¿cuántos grados debe subir para llegar a \(+7^\circ\)?
+	
+\end{enumerate}
+
+% Sigue «5. Términos semejantes», en la página impresa 30.
+
+% PRO-ALG97-S0025 — continuación de la página impresa 30.
+
+\section*{5. Términos semejantes}
+\addcontentsline{toc}{section}{5. Términos semejantes}
+
+\emph{Se llaman términos semejantes los que tienen el
+	mismo factor literal.} Los términos \(7a^2b-3a^2b-5a^2b\)
+son semejantes. El factor literal es \(a^2b\).
+
+\emph{Reducir} términos semejantes es reunirlos en un solo
+término, del mismo modo como dos o más números homogéneos
+se expresan en un solo número.
+
+\textbf{Ejemplos:} \emph{a)} \(3+5-6\).
+
+A partir de cero, en el gráfico de los números relativos,
+hay que dirigirse en sentido positivo en \(3+5\) unidades,
+en 8; desde este número se retrocede en 6 unidades y se
+llega al punto \(+2\); luego \(3+5-6=2\).
+
+\emph{b)} \(6-9\).
+
+Desde el punto correspondiente a \(+6\) se retrocede en
+9 unidades y, pasando por cero, se llega a \(-3\);
+luego \(6-9=-3\).
+
+\emph{c)} \(-2-5\).
+
+Partiendo de cero se dirige en sentido negativo en dos
+unidades y se continúa en el mismo sentido en 5 unidades
+y se llega al punto \(-7\); luego \(-2-5=-7\).
+
+Para facilitar la reducción de términos semejantes con
+factores literales, conviene tener presente que las letras,
+como factores de un término,
+% PRO-ALG97-S0026 — comienza la página impresa 31.
+equivalen a la denominación de los números concretos, de
+manera que el cálculo de la reducción se hace con los
+coeficientes y se coloca la misma letra en el resultado.
+
+\emph{d)} \(7a-2a-8a=-3a\).
+
+% Sigue el grupo final de ejercicios del capítulo I,
+% que comienza en la misma página impresa 31.
+
+% PRO-ALG97-S0026 — continuación de la página impresa 31.
+
+\subsection*{Ejercicios}
+
+Reducir los términos semejantes en las expresiones siguientes:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+	
+	% PRO-ALG97-C01-EJ-052
+	\item ¿Qué significa \(+9\), \(+a\), \(-9\), \(-a\)?
+	
+	% PRO-ALG97-C01-EJ-053
+	\item \(6-6\); \(a-a\); \(6-8\); \(7-10\); \(9-12\); \(20-25\).
+	
+	% PRO-ALG97-C01-EJ-054
+	\item \(7+15-18\); \(9+20+13-24\).
+	
+	% PRO-ALG97-C01-EJ-055
+	\item \(23-15-8\); \(32-18-14\); \(45-21-24\).
+	
+	% PRO-ALG97-C01-EJ-056
+	\item \(10-6-15\); \(20-8-16\); \(19-9-17\).
+	
+	% PRO-ALG97-C01-EJ-057
+	\item \(-4-5\); \(-12-8\); \(-14-17\); \(-18-22\).
+	
+	% PRO-ALG97-C01-EJ-058
+	\item \(9a+3a+8a\).
+	
+	% PRO-ALG97-C01-EJ-059
+	\item \(10x+9x+12x\).
+	
+	% PRO-ALG97-C01-EJ-060
+	\item \(x+5x\); \(y+y\); \(5z-z\).
+	
+	% PRO-ALG97-C01-EJ-061
+	\item \(4x+5x-5x\).
+	
+	% PRO-ALG97-C01-EJ-062
+	\item \(4x+6y+3x-6y\).
+	
+	% PRO-ALG97-C01-EJ-063
+	\item \(17a-b-12b\)
+	
+	% PRO-ALG97-C01-EJ-064
+	\item \(20m-9n+n\).
+	
+	% PRO-ALG97-C01-EJ-065
+	\item \(35x+26y-40x-25y\).
+	
+	% PRO-ALG97-C01-EJ-066
+	\item \(27a+36b-15c-26a-35b+14c\).
+	
+	% PRO-ALG97-C01-EJ-067
+	\item \(32x+30y-40z+18x-38y-z\).
+	
+	% PRO-ALG97-C01-EJ-068
+	\item \(45p-24q-16q+18r-28r-40p\).
+	
+	% PRO-ALG97-C01-EJ-069
+	\item \(8a+5b-7a+6b+9a-4b+7b-3a\).
+	
+	% PRO-ALG97-C01-EJ-070
+	% El signo menos aparece a ambos lados del salto de línea
+	% del impreso. Se representa una sola vez.
+	\item \(24a-16b+3c-8b+7a+5c+23b+14a-7c-16a-2c\).
+	
+	% PRO-ALG97-C01-EJ-071
+	\item \(3m-7n+5m-7m+5n+3n-8p-5n+8p\).
+	
+	% PRO-ALG97-C01-EJ-072
+	\item \(x-5y+8+7x-3y+5-7x+9y-13+y\).
+	
+	% PRO-ALG97-C01-EJ-073
+	\item \(27a-35b+49c-43a+69b+24a-43b-56c\).
+	
+	% PRO-ALG97-C01-EJ-074
+	\item \(63x-40y-52z-40x-20y+42z-x+15z\).
+	
+	% PRO-ALG97-S0027 — página impresa 32.
+	% La lectura de las cifras pequeñas en los ejercicios
+	% 24–29 y 32 queda pendiente de cotejo con el ejemplar.
+	% Se conservan los números mixtos como en el impreso.
+	
+	% PRO-ALG97-C01-EJ-075
+	\item \(3\frac{1}{3}a-5b+7\frac{1}{8}c-2\frac{1}{3}a
+	-4\frac{1}{2}b+\frac{1}{6}c-6\frac{1}{2}c+1\frac{1}{4}a+8b\).
+	
+	% PRO-ALG97-C01-EJ-076
+	\item \(\frac{1}{4}a-\frac{1}{3}b+4\frac{1}{2}b-\frac{5}{6}c
+	+3\frac{2}{3}a-1\frac{2}{3}c+\frac{1}{12}a
+	+\frac{1}{6}b+9\frac{1}{2}c\).
+	
+	% PRO-ALG97-C01-EJ-077
+	\item \(\frac{13}{4}a-b+\frac{7}{8}c+5\frac{1}{2}a+b-c
+	-7\frac{1}{2}a+\frac{7}{2}b-\frac{7}{8}b\).
+	
+	% PRO-ALG97-C01-EJ-078
+	\item \(\frac{3}{4}a-\frac{4}{5}b+0{,}25a+0{,}2b-a+b\).
+	
+	% PRO-ALG97-C01-EJ-079
+	\item \(0{,}75x-0{,}6y+\frac{2}{5}y+1\frac{1}{2}a-b\).
+	
+	% PRO-ALG97-C01-EJ-080
+	\item \(8\frac{1}{3}a-6{,}35b-5{,}7a-2\frac{1}{12}b
+	+1\frac{1}{6}a+7\frac{1}{3}b\).
+	
+	% PRO-ALG97-C01-EJ-081
+	\item \(a^2b+5a^2-9a^2-2a^2b\).
+	
+	% PRO-ALG97-C01-EJ-082
+	\item \(12xy-4x^2y-3x^2y-8xy\).
+	
+	% PRO-ALG97-C01-EJ-083
+	\item \(10x^3y^2-6xy^2-9x^3y^2-2xy^3\).
+	
+\end{enumerate}
+
+% Fin del capítulo I en el escaneo disponible.
+

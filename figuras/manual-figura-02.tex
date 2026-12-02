@@ -1,0 +1,29 @@
+% !TeX root = ../edicion-manual.tex
+% Figura 2 — página impresa 27.
+
+\begin{center}
+    \begin{tikzpicture}[x=1.25cm,y=1cm]
+        \draw[<->,thick] (-4.55,0) -- (4.55,0);
+
+        \foreach \x/\numero in
+            {-4/-4,-3/-3,-2/-2,-1/-1,0/0,1/+1,2/+2,3/+3,4/+4} {
+            \draw (\x,-0.07) -- (\x,0.07);
+            \node[anchor=base] at (\x,0.29) {\(\numero\)};
+        }
+
+        \node[anchor=base] at (-4,-0.43) {\(C'\)};
+        \node[anchor=base] at (-3,-0.43) {\(B'\)};
+        \node[anchor=base] at (0,-0.43) {\(A\)};
+        \node[anchor=base] at (3,-0.43) {\(B\)};
+        \node[anchor=base] at (4,-0.43) {\(C\)};
+
+        \node[anchor=base,font=\small] at (-2.15,-1.02)
+            {Números negativos};
+        \node[anchor=base,font=\small] at (2.15,-1.02)
+            {Números positivos};
+        \draw (0,-0.72) -- (0,-1.14);
+    \end{tikzpicture}
+
+    \smallskip
+    {\small Fig.~2\par}
+\end{center}
